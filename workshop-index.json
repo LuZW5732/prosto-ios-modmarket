@@ -8,19 +8,19 @@
       "downloadCount": 0,
       "name": "交易所预览 Exchange Preview",
       "author": "dbfoxtw",
-      "version": "2.1.1",
+      "version": "2.6.0",
       "status": "testing",
       "summary": "在夜间清理前预览地下交易所的兑换结果。",
-      "description": "ZIP 来自作者 GitHub Releases 直链，已核对 SHA-256。iOS 免 JIT 真机兼容性待社区实测。",
+      "description": "對應遊戲版本：正式版 1.0（VERSION 100-REV13，也支援 beta 分支的 100-REV16）\n\n- 新設定「走私者暗格（改進）防呆」（預設開）：走私者暗格（改進）裡，上鎖的箱子或機器裡有東西今晚會被交易所收走時，結束一天的畫面在清潔服務那一列下面用橘字提醒，寫出是哪個箱子、哪台機器裡的什麼（例如「熔爐裡的性能模組、效率模組」）。直接放在暗格裡的東西、其他容器（例如打開過的箱子）裡的東西不提醒。遊戲 VERSION 100-REV16 起才有作用。\n- 修正：拾荒者信物那筆交換的黑市聲望照遊戲實際加的寫，算進難度與開局特性「大嘴巴」，最多兩位小數（例如困難模式「黑市聲望 +18.75」）；原本一律寫 +25。夜間報告也一樣，快到上限時加不到 1 點的那筆不會再從報告消失。\n\n**English**\n\nSupported game version: full release 1.0 (VERSION 100-REV13; the 100-REV16 beta branch is also supported)\n\n- New \"Smuggler's Bay (Modified) warning\" setting (on by default): when the Exchange will take items tonight from locked crates or machines inside a Smuggler's Bay (Modified), the End of Day screen shows an orange line under the Janitorial Service row naming the crate or machine and the items (e.g. \"in the Furnace, Performance Module, Efficiency Module\"). Items placed directly in the bay or in other containers (such as opened crates) aren't covered. Works from game VERSION 100-REV16 on.\n- Fixed: the Scavenger's Token trade now shows the Blackmarket Reputation the game actually gives, with the difficulty and the Blabbermouth perk applied, to up to two decimal places (e.g. \"Blackmarket Reputation +18.75\" on Hard Mode); it always said +25 before. The night report does the same, and a gain of less than 1 near the cap no longer drops out of the report.",
       "minPortRev": "13.2",
-      "sourceUrl": "https://github.com/dbfoxtw/probably-stolen-mods/releases/tag/exchange-preview-v2.1.1",
+      "sourceUrl": "https://github.com/dbfoxtw/probably-stolen-mods/releases/tag/exchange-preview-v2.6.0",
       "previewUrl": "https://images.steamusercontent.com/ugc/11483481835292657368/55FD4E23619C3ABDF2F74AC2DB93751EC2A5E401/",
       "downloadMode": "direct",
-      "filename": "ProbablyStolen-ExchangePreview-2.1.1.zip",
+      "filename": "ProbablyStolen-ExchangePreview-2.6.0.zip",
       "downloadUrls": [
-        "https://github.com/dbfoxtw/probably-stolen-mods/releases/download/exchange-preview-v2.1.1/ProbablyStolen-ExchangePreview-2.1.1.zip"
+        "https://github.com/dbfoxtw/probably-stolen-mods/releases/download/exchange-preview-v2.6.0/ProbablyStolen-ExchangePreview-2.6.0.zip"
       ],
-      "sha256": "398f7eac5d3f6753f547deb99e15ced6ea17982cc68048bc0ebbe5ce37dcc18f",
+      "sha256": "538530da8995bc3f8616059901e43f0c7f0594c76b5fcb8014328dd49bf0d1a6",
       "testGuide": "启用重启后将地下交易所材料放入垃圾桶，悬停或点击查看夜间兑换预览是否正常显示；停用重启后确认存档完好。"
     },
     {
@@ -227,20 +227,20 @@
       "downloadCount": 0,
       "name": "拾荒与采矿小队 Scavenger Teams",
       "author": "Drlinglong",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "status": "testing",
       "summary": "优化拾荒小队与小行星采矿队的交货稳定性，内置八语本地化。",
-      "description": "开源原生模组（MIT），单 DLL、无前置、无额外权限。已通过静态边界核验，iOS 真机运行效果待实测。",
+      "description": "Adds the gun-parts scavenger team with service fees of 250 / 350 / 500 credits. Tier I delivers 6 loose parts and 2 junk; tier II delivers 2 crates and 4 junk; tier III delivers 3 crates and 6 junk. Each 3x3 crate unpacks into six original gun parts, with a base value of 150 credits.\n\nIncludes a new worn-metal crate icon matching the existing material crates. Crates cannot invoke single-part repair or assembly actions; unpacked native parts retain their original functionality. Existing delivery, wholesale discount, upgrade, save and phone pause/resume rules apply. Ten teams are now available through the phone contact.\n\nThe author confirmed service purchase, normal visits, crate artwork and double-click unpacking in game. 130 host regressions, native build, scanner, ten-row network layout and package checks passed. Eight languages are embedded, with 96 keys per language.\n\nClose the game and back up the old installation before replacing Mods/ScavengerTeams with the folder in this ZIP. The private test-money mod is excluded.",
       "minPortRev": "13.2",
       "sourceUrl": "https://github.com/Drlinglong/ProbablyStolenScavengerTeams",
       "previewUrl": "https://cdn.jsdelivr.net/gh/drlinglong/probablystolenscavengerteams@main/assets/workshop/cover-0.3.0-five-resources-light-zh-en.jpg",
       "downloadMode": "direct",
-      "filename": "WildsScavengerTeams-0.4.0.zip",
+      "filename": "WildsScavengerTeams-0.5.0.zip",
       "downloadUrls": [
-        "https://github.com/Drlinglong/ProbablyStolenScavengerTeams/releases/download/v0.4.0/WildsScavengerTeams-0.4.0.zip"
+        "https://github.com/Drlinglong/ProbablyStolenScavengerTeams/releases/download/v0.5.0/WildsScavengerTeams-0.5.0.zip"
       ],
       "sizeBytes": 77623,
-      "sha256": "047311b7ef5fa7742df9a670735e63cda4f289a2b82124d1727cfc743410af4b",
+      "sha256": "80c7ad089233f08d369cae1aade66ed08617f1a2d0a252463fa09435bfbab849",
       "testGuide": "启用重启后推进日程并测试拾荒/采矿小队交货流程，核对中文显示与物品入库是否正常。"
     },
     {
