@@ -31,10 +31,11 @@
       "author": "KCN-judu",
       "version": "1.2.0",
       "status": "testing",
-      "summary": "高亮标出当前顾客想收的物品（绿=普通、琥珀=赃物、红=违禁品），并带库存筛选。",
-      "description": "开源原生模组，单 DLL、无前置、无额外权限。已通过静态边界核验，iOS 真机运行效果待社区实测。",
+      "summary": "高亮标出当前顾客想收的物品（普通/赃物/违禁品分色），并支持库存筛选。",
+      "description": "接待柜台顾客时自动高亮标出其当前想收购的物品，并以不同颜色区分物品属性（绿色为普通物品、琥珀色为赃物、红色为违禁品）；遇到治安官盘查时则聚焦标出赃物与违禁品，同时提供库存类型筛选功能，便于快速定位货架与仓库存货。该模组为开源单 DLL 原生模组，无需前置依赖与额外权限，已通过静态边界核验，iOS 真机运行效果待社区实测。",
       "minPortRev": "13.2",
       "sourceUrl": "https://github.com/KCN-judu/ProbablyStolen-DemandHighlight",
+      "previewUrl": "https://cdn.jsdelivr.net/gh/kcn-judu/probablystolen-demandhighlight@main/preview.png",
       "downloadMode": "direct",
       "filename": "demand_highlight-1.2.0.zip",
       "downloadUrls": [
@@ -42,7 +43,7 @@
       ],
       "sizeBytes": 83448,
       "sha256": "e52fa1e4f47adc61ca769b4a2d3b929104fb100d3ff73519d20f246208255bb3",
-      "testGuide": "启用重启后进入测试存档，接待顾客时观察柜台与仓库内的物品框线高亮是否正常显示，治安官盘查时是否仅标出赃物与违禁品。停用重启后确认存档读写正常。"
+      "testGuide": "启用模组并重启进入测试存档，接待顾客时确认柜台与仓库内目标物品分色框线正常显示，触屏测试库存筛选是否可用；遇治安官盘查时核验是否仅标出赃物与违禁品。最后停用重启，确认存档读写正常。"
     },
     {
       "id": "quick_call",
@@ -56,6 +57,7 @@
       "description": "开源原生模组，单 DLL、无前置、无额外权限。已通过静态边界核验，iOS 真机运行效果待实测。",
       "minPortRev": "13.2",
       "sourceUrl": "https://github.com/KCN-judu/ProbablyStolen-QuickCall",
+      "previewUrl": "https://cdn.jsdelivr.net/gh/kcn-judu/probablystolen-quickcall@main/preview.png",
       "downloadMode": "direct",
       "filename": "quick_call-1.0.1.zip",
       "downloadUrls": [
@@ -69,14 +71,15 @@
       "id": "window_workspaces",
       "feedbackCount": 0,
       "downloadCount": 0,
-      "name": "窗口吸附与工作区 Window Workspaces",
+      "name": "窗口吸附与工作区 | Window Workspaces",
       "author": "KCN-judu",
       "version": "1.0.1",
       "status": "testing",
-      "summary": "拖动储物窗口时自动边缘吸附，支持按工作区切换成组窗口。",
-      "description": "开源原生模组，单 DLL、无前置、无额外权限。注：工作区切换含快捷键功能，窗口吸附可在触屏直接体验。",
+      "summary": "拖动储物窗口时自动边缘吸附对齐，并支持按工作区一键切换成组窗口。",
+      "description": "为《深空当铺》增加窗口边缘吸附与工作区管理功能。拖动多个储物容器窗口靠近时可自动对齐吸附，方便整理密集的界面布局；同时支持将已打开的成组容器保存为工作区，通过按键快速切换不同窗口组合。本模组为开源原生单 DLL 实现，无前置模组依赖且无需额外权限。需注意工作区切换依赖快捷键，iOS 端在无外接键盘时主要可直接使用触屏拖动吸附功能。",
       "minPortRev": "13.2",
       "sourceUrl": "https://github.com/KCN-judu/ProbablyStolen-WindowWorkspaces",
+      "previewUrl": "https://cdn.jsdelivr.net/gh/kcn-judu/probablystolen-windowworkspaces@main/preview.png",
       "downloadMode": "direct",
       "filename": "window_workspaces-1.0.1.zip",
       "downloadUrls": [
@@ -84,7 +87,7 @@
       ],
       "sizeBytes": 42535,
       "sha256": "e675f0ba380f68ab10b90f26f0e156899a9724d216983698d5e74e2d3c3b5581",
-      "testGuide": "启用重启后打开多个储物窗口并拖动，测试窗口边缘吸附是否生效、是否影响原有触控拖拽；若无外接键盘，记录工作区切换的可用性。"
+      "testGuide": "启用模组重启后进入存档，同时打开多个储物窗口。触屏拖动窗口靠近另一窗口边缘，验证能否自动吸附对齐且不影响正常拖拽与关闭；若有外接键盘，可补充测试工作区一键切换是否正常。"
     },
     {
       "id": "auto_uv_lamp",
@@ -98,6 +101,7 @@
       "description": "开源原生模组，单 DLL、无前置、无额外权限。已通过静态边界核验，iOS 真机运行效果待实测。",
       "minPortRev": "13.2",
       "sourceUrl": "https://github.com/FASUZO/ProbablyStolenMOD",
+      "previewUrl": "https://cdn.jsdelivr.net/gh/FASUZO/ProbablyStolenMOD@main/auto_uv_lamp/preview.png",
       "downloadMode": "direct",
       "filename": "PS-auto_uv_lamp-2.0.0.zip",
       "downloadUrls": [
@@ -119,6 +123,7 @@
       "description": "开源纯 IMod 原生模组（不依赖 0Harmony），单 DLL、无前置、无额外权限。理论免 JIT 兼容性极高，欢迎优先真机实测。",
       "minPortRev": "13.2",
       "sourceUrl": "https://github.com/FASUZO/ProbablyStolenMOD",
+      "previewUrl": "https://cdn.jsdelivr.net/gh/FASUZO/ProbablyStolenMOD@main/machine_power_layout/preview.png",
       "downloadMode": "direct",
       "filename": "PS-machine_power_layout-3.1.0.zip",
       "downloadUrls": [
@@ -140,6 +145,7 @@
       "description": "开源原生模组（MIT），单 DLL、无前置、无额外权限。已通过静态边界核验，iOS 屏幕比例与立绘对齐效果待实测。",
       "minPortRev": "13.2",
       "sourceUrl": "https://github.com/Sunny-Jiang-chs/GlassCounterPortrait",
+      "previewUrl": "https://images.steamusercontent.com/ugc/9467661635068538642/5F1690CE8DDA81B7F99A96004CB72FC76FE31C7B/",
       "downloadMode": "direct",
       "filename": "glass_counter_portrait-0.1.22.zip",
       "downloadUrls": [
@@ -161,6 +167,7 @@
       "description": "开源原生模组，单 DLL、无前置、无额外权限。已通过本机与上游双重静态边界核验，iOS 真机运行效果待实测。",
       "minPortRev": "13.2",
       "sourceUrl": "https://github.com/Matsulen/ProbablyStolen-RecyclableBottleSign",
+      "previewUrl": "https://cdn.jsdelivr.net/gh/matsulen/probablystolen-recyclablebottlesign@main/preview.png",
       "downloadMode": "direct",
       "filename": "RecyclableSign.zip",
       "downloadUrls": [
@@ -182,6 +189,7 @@
       "description": "开源原生模组，单 DLL、无前置、无额外权限。已通过静态边界核验，iOS 真机渲染效果待实测。",
       "minPortRev": "13.2",
       "sourceUrl": "https://github.com/tinygrox/SaveMyEyes",
+      "previewUrl": "https://cdn.jsdelivr.net/gh/tinygrox/savemyeyes@master/preview.png",
       "downloadMode": "direct",
       "filename": "SaveMyEyes.zip",
       "downloadUrls": [
@@ -203,6 +211,7 @@
       "description": "开源原生模组，单 DLL、无前置、无额外权限。已通过静态边界核验，触屏打开方式与滚动体验待真机实测。",
       "minPortRev": "13.2",
       "sourceUrl": "https://github.com/WhiteFeather127/ProbablyEnoughItems",
+      "previewUrl": "https://cdn.jsdelivr.net/gh/whitefeather127/probablyenoughitems@master/preview.png",
       "downloadMode": "direct",
       "filename": "ProbablyEnoughItems-v0.2.1.zip",
       "downloadUrls": [
@@ -224,6 +233,7 @@
       "description": "开源原生模组（MIT），单 DLL、无前置、无额外权限。已通过静态边界核验，iOS 真机运行效果待实测。",
       "minPortRev": "13.2",
       "sourceUrl": "https://github.com/Drlinglong/ProbablyStolenScavengerTeams",
+      "previewUrl": "https://cdn.jsdelivr.net/gh/drlinglong/probablystolenscavengerteams@main/assets/workshop/cover-0.3.0-five-resources-light-zh-en.jpg",
       "downloadMode": "direct",
       "filename": "WildsScavengerTeams-0.4.0.zip",
       "downloadUrls": [
@@ -245,6 +255,7 @@
       "description": "开源原生模组，单 DLL、无前置、无额外权限。已通过静态边界核验，非常适合触屏端加快日常交易节奏。",
       "minPortRev": "13.2",
       "sourceUrl": "https://github.com/ukpkmkk91/Probably-Stolen-Skip",
+      "previewUrl": "https://images.steamusercontent.com/ugc/10732860229404635547/33CBFBE5455EAC29B1C5CBDD74662C97A815A8CA/?imw=512&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false",
       "downloadMode": "direct",
       "filename": "DialogueFlow-0.1.2.zip",
       "downloadUrls": [
@@ -266,6 +277,7 @@
       "description": "开源原生模组，单 DLL、无前置、无额外权限。已通过静态边界核验，iOS 真机平板界面显示待实测。",
       "minPortRev": "13.2",
       "sourceUrl": "https://github.com/a-65536/Mod-ProbablyStolen-ChemTabletExpansion",
+      "previewUrl": "https://images.steamusercontent.com/ugc/12260470725899215597/EB44C674A78471611F5D736C61659ECE84AD4510/",
       "downloadMode": "direct",
       "filename": "chem-tablet-expansion-v1.1.3.zip",
       "downloadUrls": [
@@ -287,6 +299,7 @@
       "description": "开源原生模组，单 DLL、无前置、无额外权限。已通过静态边界核验，新内容与存档兼容性建议先用测试档验收。",
       "minPortRev": "13.2",
       "sourceUrl": "https://github.com/AyinINcradle/probably-stolen-tape-art",
+      "previewUrl": "https://cdn.jsdelivr.net/gh/AyinINcradle/probably-stolen-tape-art@main/src/TapeArt/preview.png",
       "downloadMode": "direct",
       "filename": "tape_art_v1.2.5.zip",
       "downloadUrls": [
@@ -308,6 +321,7 @@
       "description": "开源原生模组，单 DLL、无前置、无额外权限。已通过静态边界核验，iOS 真机帧率与进度条显示待实测。",
       "minPortRev": "13.2",
       "sourceUrl": "https://github.com/ymd1010cat/PS-MachineRealtime",
+      "previewUrl": "https://images.steamusercontent.com/ugc/12722424918445226748/4D42AF9C67E17D47B8B3F0864A3CE0FAB9F2E355/",
       "downloadMode": "direct",
       "filename": "machine_realtime-1.1.0.zip",
       "downloadUrls": [
@@ -613,6 +627,108 @@
       "testGuide": "记录设备型号、iOS 与移植包版本。导入并启用重启后，确认模组菜单无报错且核心功能生效；若加载失败，请开启 port-mod-diagnostics.enable 并反馈日志中的具体报错原因。",
       "version": "1.0.23",
       "previewUrl": "https://staticdelivery.nexusmods.com/mods/9791/images/1439/1439-1794552719-966548200.png"
+    },
+    {
+      "id": "sfi.betterrecorder",
+      "feedbackCount": 0,
+      "downloadCount": 0,
+      "name": "更好的录音机 | Better Recorder",
+      "author": "Xxuebi",
+      "version": "1.2.2",
+      "status": "testing",
+      "summary": "以聊天气泡查看当天的完整录音、成交物品和价格。内置六套配色，可切换回原版录音机。支持游戏的八种界面语言。 / Read the full day's recordings and trade prices in a chat view. C",
+      "description": "以聊天气泡查看当天的完整录音、成交物品和价格。内置六套配色，可切换回原版录音机。支持游戏的八种界面语言。 / Read the full day's recordings and trade prices in a chat view. Choose from six palettes or switch to the original recorder. Supports all eight in-game interface languages.",
+      "minPortRev": "13.2",
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3838285218",
+      "previewUrl": "https://images.steamusercontent.com/ugc/12621280778550860934/B0E30DA4456C268A459C858C6EA94F32F03364C3/",
+      "downloadMode": "webpage",
+      "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3838285218",
+      "downloadNotice": "此模组托管于 Steam 创意工坊（ID: 3838285218）。请在 PC 端 Steam 订阅后，将 steamapps\\workshop\\content\\4348910\\3838285218 打包为 ZIP 传至手机导入。"
+    },
+    {
+      "id": "better-cashier",
+      "feedbackCount": 0,
+      "downloadCount": 0,
+      "name": "更好的收银台 Better Cashier",
+      "author": "KHAIVN",
+      "version": "1.8.4",
+      "status": "testing",
+      "summary": "收银台（谈判平板）界面改造：面板宽度缩到原版 0.8，内部真重排，不横向压字；出售给客人和从客人手里收购都使用同一套商品卡片——游戏原版图标、名称×数量、单价在名称下方、整组总价在卡片右下角，同名同价自动堆叠；出售面板在卡片右上角显示相对买",
+      "description": "收银台（谈判平板）界面改造：面板宽度缩到原版 0.8，内部真重排，不横向压字；出售给客人和从客人手里收购都使用同一套商品卡片——游戏原版图标、名称×数量、单价在名称下方、整组总价在卡片右下角，同名同价自动堆叠；出售面板在卡片右上角显示相对买入价的盈亏（赚为绿色、亏为红色，带货币图标；自己生产、没有买入价的物品按 0 成本计，卖多少就显示赚多少）。卡片只展示，不可点击、不展开原版溢价明细。客人名字放大并改用常规字体，隐藏名字下方的吸引原因小字。缩放改为大 1.0 / 中 0.75 / 小 0.6。批发客人默认显示“批发”按钮，把商品放上柜台后变成“购买”，两个按钮叠在右下角同一位置。议价、情报、枪械订单面板的主按钮（接受报价 / 购买情报）也按文字宽度贴合并靠右。议价面板的四档百分比按钮复制到主面板左下角、与主操作按钮同一行：出售时 -10%/-25%/-50%/-75% 折扣，收购时 +10%/+25%/+50%/+75% 加价。议价次级面板贴到平板左侧，外壳水平镜像、文字按钮保持正向。买卖型客人的标题按最后放上柜台的物品判断：最后放玩家商品显示“购买”，最后放客人商品显示“出售”。与《顾客上货助手》共存时，只在出售面板把我们的折扣/加价快捷键下移一行、原位置留给对方的“一键上货”按钮，并把新增空间补成纸面同色；其它面板布局不变。只改界面，不改买卖、议价和价格计算，也不写存档。[EN] A UI overhaul of the negotiation tablet: panel width is reduced to 80% of vanilla with a real internal relayout (no squashed text). Both selling to clients and buying from them use the same item cards: vanilla item icon, name x count, unit price under the name, stack total at the bottom-right, and identical items are stacked automatically. On the selling panel each card shows profit or loss versus its purchase price at the top-right (green for profit, red for loss, with the credit icon; self-produced items without a purchase price count as zero cost, so their full sale value shows as profit). Cards are display-only: no clicking and no vanilla price-breakdown expansion. The client name is enlarged in a regular body font and the attracted-by subtitle is hidden. Zoom levels are 1.0 / 0.75 / 0.6. Wholesale clients show a Wholesale button by default, which turns into Buy once goods are placed on the counter; both share the same bottom-right slot. The accept-offer and purchase-info buttons on barter, info and gun-order panels are also sized to their text and right-aligned. The bargain panel's four percentage buttons are mirrored to the lower-left of the main panel on the main action row: -10%/-25%/-50%/-75% discounts when selling, +10%/+25%/+50%/+75% markups when buying. The secondary bargain panel docks to the left of the tablet with its shell mirrored and its text kept upright. For clients who both buy and sell, the title follows the last item placed on the counter: own goods show Buy, client goods show Sell. UI only: no trade, bargaining or pricing changes, and no save data is written. When Customer Stocking is installed, only the selling panel moves our discount/markup shortcuts onto an extra row, leaves the original row to its One-Click Stock button and fills the added space with the paper colour; other panels are unchanged. [EN] UI overhaul for the negotiation tablet: panel narrowed to 80% with a real internal relayout; selling and buying use the same item cards with vanilla icons, name x count, unit price and stack total; identical items stack; selling cards show profit/loss versus purchase price (unknown cost counts as 0); cards are display-only and never expand; client name enlarged in a regular body font with the attracted-by subtitle hidden; wholesale/buy buttons share the bottom-right slot; -10%/-25%/-50%/-75% discount or +10%/+25%/+50%/+75% markup shortcuts sit at the lower-left; the bargain panel docks to the left with a mirrored shell; zoom levels are 1.0/0.75/0.6; the sell/buy title follows the last item placed on the counter. UI only: no trade, pricing or save changes.",
+      "minPortRev": "13.2",
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833978053",
+      "previewUrl": "https://images.steamusercontent.com/ugc/15963404673054290241/DE761CACBF3FA393975D07850A63DE96D0629029/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false",
+      "downloadMode": "webpage",
+      "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833978053",
+      "downloadNotice": "此模组托管于 Steam 创意工坊（ID: 3833978053）。请在 PC 端 Steam 订阅后，将 steamapps\\workshop\\content\\4348910\\3833978053 打包为 ZIP 传至手机导入。"
+    },
+    {
+      "id": "_64_Assemblies_.dll_Capabilities_Capabilities_Name_Author_ModVer",
+      "feedbackCount": 0,
+      "downloadCount": 0,
+      "name": "酵母今晚留下来",
+      "author": "魔雨雾理沙",
+      "version": "1.0.0",
+      "status": "testing",
+      "summary": "酒瓶点「开始发酵」时，可重复使用的酵母（无限酵母 / 酵母反应器）会留在酒瓶所在的容器里，而不是被丢进仓库。",
+      "description": "酒瓶点「开始发酵」时，可重复使用的酵母（无限酵母 / 酵母反应器）会留在酒瓶所在的容器里，而不是被丢进仓库。",
+      "minPortRev": "13.2",
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3831834469",
+      "previewUrl": "https://images.steamusercontent.com/ugc/10283243931940458381/3EB73BA22F8DA1B85EAEE05BCF2292AF6A6FA577/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false",
+      "downloadMode": "webpage",
+      "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3831834469",
+      "downloadNotice": "此模组托管于 Steam 创意工坊（ID: 3831834469）。请在 PC 端 Steam 订阅后，将 steamapps\\workshop\\content\\4348910\\3831834469 打包为 ZIP 传至手机导入。"
+    },
+    {
+      "id": "shutter_events",
+      "feedbackCount": 0,
+      "downloadCount": 0,
+      "name": "卷帘门今日事件 Shutter Events",
+      "author": "User",
+      "version": "1.3.4",
+      "status": "testing",
+      "summary": "Today's events before opening; four or more events use clear pages with previous/next controls, while durations share th",
+      "description": "Today's events before opening; four or more events use clear pages with previous/next controls, while durations share the title line and larger font settings auto-fit down to the original 100% range. A snapshot of investigation progress and case amount is shown on closing. 开店前显示今日事件；4 条及以上事件自动分页并提供上一页/下一页；持续时间与事件标题同一行；字号调大放不下时自动回落到原 100% 范围；闭店时读取一次调查进度与涉案总金额，读档和应用设置时按需刷新；沿用原有设置，无新增权限。",
+      "minPortRev": "13.2",
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829019153",
+      "previewUrl": "https://images.steamusercontent.com/ugc/13311435124735003170/CF6332BAF1F633986A86179F470C8D18AA3615AA/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false",
+      "downloadMode": "webpage",
+      "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829019153",
+      "downloadNotice": "此模组托管于 Steam 创意工坊（ID: 3829019153）。请在 PC 端 Steam 订阅后，将 steamapps\\workshop\\content\\4348910\\3829019153 打包为 ZIP 传至手机导入。"
+    },
+    {
+      "id": "annotation_pencil",
+      "feedbackCount": 0,
+      "downloadCount": 0,
+      "name": "描述铅笔 Annotation Pencil",
+      "author": "Uleyk",
+      "version": "1.6.0",
+      "status": "testing",
+      "summary": "一支铅笔工具。拖到任意自己的物品上，就能改写它的说明文字（白色描述 + 灰色风味文字）；可随时一键还原成原版。书写时锁定目标并阻止点击穿透。先用鼠标框选同类物品再使用铅笔，点「应用」会写入被框选到的同种物品；也可在窗口内按住 Tab + T",
+      "description": "一支铅笔工具。拖到任意自己的物品上，就能改写它的说明文字（白色描述 + 灰色风味文字）；可随时一键还原成原版。书写时锁定目标并阻止点击穿透。先用鼠标框选同类物品再使用铅笔，点「应用」会写入被框选到的同种物品；也可在窗口内按住 Tab + T 拖框选。写入前过滤违禁词、联系方式与网址/号码。装有深空串门并登录时，会在物品上留下一层加密的溯源记录（最多 3 条，只有作者持私钥可解）。",
+      "minPortRev": "13.2",
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833960947",
+      "previewUrl": "https://images.steamusercontent.com/ugc/9888884964505371105/96B30ED97FE3493527DB5A833E2E0A962C9AE281/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false",
+      "downloadMode": "webpage",
+      "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833960947",
+      "downloadNotice": "此模组托管于 Steam 创意工坊（ID: 3833960947）。请在 PC 端 Steam 订阅后，将 steamapps\\workshop\\content\\4348910\\3833960947 打包为 ZIP 传至手机导入。"
+    },
+    {
+      "id": "reputation_pop",
+      "feedbackCount": 0,
+      "downloadCount": 0,
+      "name": "声望飘字 Reputation Pop",
+      "author": "User",
+      "version": "1.1.0",
+      "status": "testing",
+      "summary": "Pops a faction-colored number (e.g. +0.5) after every trade. 每次交易后弹出带阵营颜色的声望变化数字。",
+      "description": "Pops a faction-colored number (e.g. +0.5) after every trade. 每次交易后弹出带阵营颜色的声望变化数字。",
+      "minPortRev": "13.2",
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829053332",
+      "previewUrl": "https://images.steamusercontent.com/ugc/18299469222616188132/490E0D7DD653D661ECEF6495503E5DA8BC06CFBF/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false",
+      "downloadMode": "webpage",
+      "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829053332",
+      "downloadNotice": "此模组托管于 Steam 创意工坊（ID: 3829053332）。请在 PC 端 Steam 订阅后，将 steamapps\\workshop\\content\\4348910\\3829053332 打包为 ZIP 传至手机导入。"
     }
   ]
 }
