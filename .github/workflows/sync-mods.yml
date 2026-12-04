@@ -1,0 +1,72 @@
+name: Sync mod index
+
+'on':
+  schedule:
+    - cron: '0 20 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Check for updates without publishing
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-mods-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check upstream mods
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          args=()
+          if [[ "$DRY_RUN" == true ]]; then
+            args+=(--dry-run)
+          fi
+          python scripts/sync_mods.py "${args[@]}"
+
+      - name: Publish updated index and purge CDN
+        if: ${{ github.ref == 'refs/heads/main' && !inputs.dry_run }}
+        run: |
+          if git diff --quiet -- workshop-index.json; then
+            exit 0
+          else
+            diff_status=$?
+            if [[ "$diff_status" != 1 ]]; then
+              exit "$diff_status"
+            fi
+          fi
+
+          message=$(python - <<'PY'
+          import json
+          import subprocess
+
+          path = 'workshop-index.json'
+          previous = json.loads(subprocess.check_output(['git', 'show', f'HEAD:{path}']))
+          before = {mod['id']: mod for mod in previous['mods']}
+          with open(path, encoding='utf-8') as stream:
+              current = json.load(stream)
+          changed = [mod['id'] for mod in current['mods'] if mod != before.get(mod['id'])]
+          ids = ', '.join(changed[:5])
+          suffix = f' +{len(changed) - 5} more' if len(changed) > 5 else ''
+          print(f'Sync {len(changed)} mods: {ids}{suffix}')
+          PY
+          )
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- workshop-index.json
+          git commit -m "$message"
+          git push origin HEAD:main
+          curl -fsS "https://purge.jsdelivr.net/gh/LuZW5732/prosto-ios-modmarket@main/workshop-index.json" || true
