@@ -1500,7 +1500,11 @@
       "previewUrl": "https://images.steamusercontent.com/ugc/17821987359033320964/745B39B611897ACBDC7C366FC74B7E573548DBBC/",
       "downloadMode": "webpage",
       "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3837983447",
-      "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3837983447 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。"
+      "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3837983447 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。",
+      "aliases": [
+        "steam_3829730904",
+        "steam_3839773708"
+      ]
     },
     {
       "id": "lemocuber_probablymultiplayer",
