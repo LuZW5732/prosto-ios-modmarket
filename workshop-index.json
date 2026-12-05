@@ -593,24 +593,6 @@
       "previewUrl": "https://staticdelivery.nexusmods.com/mods/9791/images/62/62-1794011519-23965631.png"
     },
     {
-      "id": "kamakoto.wine_berry_quality_badges",
-      "feedbackCount": 0,
-      "downloadCount": 0,
-      "name": "荧光莓鉴定角标 WineBerryQualityBadges",
-      "author": "Kamakoto",
-      "status": "verified",
-      "summary": "放大镜鉴定荧光莓后在右上角保留品质色标，并随存档保存。",
-      "description": "已通过本机原版 DLL 二进制初筛（单 DLL、无权限、无前置、无 Transpiler/FieldRef），欢迎真机测试。",
-      "minPortRev": "13.2",
-      "sourceUrl": "https://www.nexusmods.com/probablystolen/mods/1223",
-      "downloadMode": "webpage",
-      "downloadPageUrl": "https://www.nexusmods.com/probablystolen/mods/1223",
-      "downloadNotice": "在 Nexus Mods 页面打开 Files 标签页，选择适配正式版（非 MelonLoader）的最新 ZIP 手动下载，再回到启动器「模组」页导入。网站可能要求登录。",
-      "testGuide": "记录设备型号、iOS 与移植包版本。导入并启用重启后，确认模组菜单无报错且核心功能生效；若加载失败，请开启 port-mod-diagnostics.enable 并反馈日志中的具体报错原因。",
-      "version": "1",
-      "previewUrl": "https://staticdelivery.nexusmods.com/mods/9791/images/1223/1223-1793853460-28171861.png"
-    },
-    {
       "id": "kamakoto.machine_status_badges",
       "feedbackCount": 0,
       "downloadCount": 0,
@@ -661,13 +643,10 @@
       "downloadMode": "webpage",
       "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833978053",
       "downloadNotice": "此模组托管于 Steam 创意工坊（ID: 3833978053）。请在 PC 端 Steam 订阅后，将 steamapps\\workshop\\content\\4348910\\3833978053 打包为 ZIP 传至手机导入。",
-      "steamWorkshopId": "3833978053",
-      "aliases": [
-        "steam_3832375264"
-      ]
+      "steamWorkshopId": "3833978053"
     },
     {
-      "id": "_64_Assemblies_.dll_Capabilities_Capabilities_Name_Author_ModVer",
+      "id": "bottle.yeast.stay",
       "feedbackCount": 0,
       "downloadCount": 0,
       "name": "酵母今晚留下来",
@@ -699,10 +678,7 @@
       "downloadMode": "webpage",
       "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829019153",
       "downloadNotice": "此模组托管于 Steam 创意工坊（ID: 3829019153）。请在 PC 端 Steam 订阅后，将 steamapps\\workshop\\content\\4348910\\3829019153 打包为 ZIP 传至手机导入。",
-      "steamWorkshopId": "3829019153",
-      "aliases": [
-        "steam_3839534065"
-      ]
+      "steamWorkshopId": "3829019153"
     },
     {
       "id": "annotation_pencil",
@@ -794,10 +770,7 @@
       "downloadMode": "webpage",
       "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835147893",
       "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3835147893 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。",
-      "steamWorkshopId": "3835147893",
-      "aliases": [
-        "steam_3834518042"
-      ]
+      "steamWorkshopId": "3835147893"
     },
     {
       "id": "cute_portraits",
@@ -854,7 +827,12 @@
       "previewUrl": "https://images.steamusercontent.com/ugc/11668747717416578064/80477774C4D8F7D2A9AC3C2A2C42795D2D59428F/",
       "downloadMode": "webpage",
       "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830557056",
-      "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3830557056 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。"
+      "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3830557056 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。",
+      "steamWorkshopId": "3830557056",
+      "nexusModId": "1223",
+      "aliases": [
+        "kamakoto.wine_berry_quality_badges"
+      ]
     },
     {
       "id": "Pen_mod_QoL_Tweaks",
@@ -1500,11 +1478,7 @@
       "previewUrl": "https://images.steamusercontent.com/ugc/17821987359033320964/745B39B611897ACBDC7C366FC74B7E573548DBBC/",
       "downloadMode": "webpage",
       "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3837983447",
-      "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3837983447 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。",
-      "aliases": [
-        "steam_3829730904",
-        "steam_3839773708"
-      ]
+      "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3837983447 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。"
     },
     {
       "id": "lemocuber_probablymultiplayer",
