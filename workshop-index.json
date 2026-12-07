@@ -2072,6 +2072,27 @@
       "downloadMode": "webpage",
       "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3828921912",
       "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3828921912 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。"
+    },
+    {
+      "id": "yu_module_sort",
+      "feedbackCount": 0,
+      "downloadCount": 0,
+      "name": "智能排列 模组（Smart Arrangement · Modules）",
+      "author": "玉弓芒",
+      "steamPopularity": 1285,
+      "steamDownloads": 149752,
+      "version": "0.63.3",
+      "status": "testing",
+      "summary": "右键机器的模组舱空格，按词条收益与相邻效果智能优化模组摆放。Right-click an empty module bay cell to optimize module placement.",
+      "description": "右键机器的模组舱空格，按词条收益与相邻效果智能优化模组摆放。Right-click an empty module bay cell to optimize module placement.",
+      "minPortRev": "13.2",
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834649530",
+      "assemblyName": "ModuleSort",
+      "steamWorkshopId": "3834649530",
+      "previewUrl": "https://images.steamusercontent.com/ugc/13799903997603637649/C139D72A79E29718A6CE0EC1862D32A2986C629A/",
+      "downloadMode": "webpage",
+      "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834649530",
+      "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3834649530 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。"
     }
   ]
 }
