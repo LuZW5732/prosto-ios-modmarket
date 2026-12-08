@@ -2117,19 +2117,23 @@
       "id": "fishing-cuisine-expansion",
       "feedbackCount": 0,
       "downloadCount": 0,
-      "name": "Fishing Cuisine Expansion",
+      "name": "钓鱼料理扩展 Fishing Cuisine Expansion",
       "author": "ALR",
       "version": "2.1.1",
       "status": "testing",
-      "summary": "Cooking station, cookware and 26 fish recipes.",
-      "description": "Cooking station, cookware and 26 fish recipes.",
+      "summary": "为「去钓鱼！GoFishing!」新增料理台、厨具、调料、26 道鱼类食谱与食客订单（需搭配 GoFishing!）。",
+      "description": "钓鱼料理扩展（Fishing Cuisine Expansion）为《深空当铺》的「去钓鱼！GoFishing!」加入料理台、厨具、调料和食客订单。可使用整鱼、鱼肉、风干鱼及成品鱼罐头制作 26 道菜品、发现配方并经营料理生意。\n\n必需前置：去钓鱼！GoFishing!（ps-fishing-gameplay / Steam 3829110153）。请同时安装并启用前置与本模组后重启游戏。",
       "minPortRev": "13.2",
       "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830031787",
       "assemblyName": "PSFishingCuisineExpansion",
       "steamWorkshopId": "3830031787",
       "downloadMode": "webpage",
       "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830031787",
-      "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3830031787 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。"
+      "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3830031787 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。",
+      "previewUrl": "https://images.steamusercontent.com/ugc/12090919796478682103/B49291E192572718E4BD91EC0609EEE515895FAC/",
+      "prerequisites": [
+        "ps-fishing-gameplay"
+      ]
     },
     {
       "id": "ps-fishing-gameplay",
@@ -2149,7 +2153,10 @@
       "downloadMode": "webpage",
       "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829110153",
       "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3829110153 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。",
-      "testGuide": "在 iOS 真机启用模组并进入存档，触屏打开钓鱼、远征、加工与水产养殖界面，测试按钮点按及滑动是否灵敏、文字排版有无遮挡；完成一次捕捞或加工流程后存档重进，确认数据正常且无卡顿闪退。"
+      "testGuide": "在 iOS 真机启用模组并进入存档，触屏打开钓鱼、远征、加工与水产养殖界面，测试按钮点按及滑动是否灵敏、文字排版有无遮挡；完成一次捕捞或加工流程后存档重进，确认数据正常且无卡顿闪退。",
+      "prerequisites": [
+        "fishing-cuisine-expansion"
+      ]
     }
   ]
 }
