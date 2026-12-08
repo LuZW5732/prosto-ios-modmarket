@@ -2135,19 +2135,21 @@
       "id": "ps-fishing-gameplay",
       "feedbackCount": 0,
       "downloadCount": 0,
-      "name": "GoFishing",
+      "name": "GoFishing! 钓鱼与水产扩展 (Fish Expansion)",
       "author": "ALR",
       "version": "2.6.3",
       "status": "testing",
-      "summary": "Fishing gameplay, expeditions, processing and aquaculture.",
-      "description": "Fishing gameplay, expeditions, processing and aquaculture.",
+      "summary": "新增钓鱼玩法、远征捕捞、渔获加工与水产养殖系统，拓展经营体验。",
+      "description": "本模组由 ALR 制作，为游戏新增完整的钓鱼与水产扩展玩法。涵盖垂钓玩法、远征捕捞、渔获加工以及水产养殖等核心内容，在日常当铺经营之外拓展出全新的资源采集、加工与养成循环。整体内容兼具休闲趣味与经营深度，适合希望丰富中后期玩法的玩家体验。当前版本为 v2.6.3，具体细节与更新日志可前往 Steam 创意工坊原页面查看。",
       "minPortRev": "13.2",
       "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829110153",
       "assemblyName": "PSFishingGameplay",
       "steamWorkshopId": "3829110153",
+      "previewUrl": "https://images.steamusercontent.com/ugc/13196255399123908587/632EB348AD737419D4EFE0D6D7EA2AA35D36511F/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false",
       "downloadMode": "webpage",
       "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829110153",
-      "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3829110153 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。"
+      "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3829110153 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。",
+      "testGuide": "在 iOS 真机启用模组并进入存档，触屏打开钓鱼、远征、加工与水产养殖界面，测试按钮点按及滑动是否灵敏、文字排版有无遮挡；完成一次捕捞或加工流程后存档重进，确认数据正常且无卡顿闪退。"
     }
   ]
 }
