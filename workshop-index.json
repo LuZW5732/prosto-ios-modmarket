@@ -600,15 +600,16 @@
       "author": "Kamakoto",
       "status": "verified",
       "summary": "在机器右上角与左下角展示运行状态和数值提示角标，支持齿轮设置自定义。",
-      "description": "与荧光莓鉴定角标同作者的正式版高人气模组，纯状态展示、无需快捷键。",
+      "description": "Show Machine's status",
       "minPortRev": "13.2",
       "sourceUrl": "https://www.nexusmods.com/probablystolen/mods/1439",
       "downloadMode": "webpage",
-      "downloadPageUrl": "https://www.nexusmods.com/probablystolen/mods/1439",
+      "downloadPageUrl": "https://www.nexusmods.com/probablystolen/mods/1439?tab=files",
       "downloadNotice": "在 Nexus Mods 页面打开 Files 标签页，选择适配正式版（非 MelonLoader）的最新 ZIP 手动下载，再回到启动器「模组」页导入。网站可能要求登录。",
       "testGuide": "记录设备型号、iOS 与移植包版本。导入并启用重启后，确认模组菜单无报错且核心功能生效；若加载失败，请开启 port-mod-diagnostics.enable 并反馈日志中的具体报错原因。",
-      "version": "1.0.23",
-      "previewUrl": "https://staticdelivery.nexusmods.com/mods/9791/images/1439/1439-1794552719-966548200.png"
+      "version": "1.0.28",
+      "previewUrl": "https://staticdelivery.nexusmods.com/mods/9791/images/1439/1439-1794552719-966548200.png",
+      "remoteUpdatedAt": "2026-12-09T06:23:14Z"
     },
     {
       "id": "sfi.betterrecorder",
