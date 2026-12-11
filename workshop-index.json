@@ -8,19 +8,19 @@
       "downloadCount": 0,
       "name": "交易所预览 Exchange Preview",
       "author": "dbfoxtw",
-      "version": "2.6.0",
+      "version": "2.7.1",
       "status": "testing",
       "summary": "在夜间清理前预览地下交易所的兑换结果。",
-      "description": "對應遊戲版本：正式版 1.0（VERSION 100-REV13，也支援 beta 分支的 100-REV16）\n\n- 新設定「走私者暗格（改進）防呆」（預設開）：走私者暗格（改進）裡，上鎖的箱子或機器裡有東西今晚會被交易所收走時，結束一天的畫面在清潔服務那一列下面用橘字提醒，寫出是哪個箱子、哪台機器裡的什麼（例如「熔爐裡的性能模組、效率模組」）。直接放在暗格裡的東西、其他容器（例如打開過的箱子）裡的東西不提醒。遊戲 VERSION 100-REV16 起才有作用。\n- 修正：拾荒者信物那筆交換的黑市聲望照遊戲實際加的寫，算進難度與開局特性「大嘴巴」，最多兩位小數（例如困難模式「黑市聲望 +18.75」）；原本一律寫 +25。夜間報告也一樣，快到上限時加不到 1 點的那筆不會再從報告消失。\n\n**English**\n\nSupported game version: full release 1.0 (VERSION 100-REV13; the 100-REV16 beta branch is also supported)\n\n- New \"Smuggler's Bay (Modified) warning\" setting (on by default): when the Exchange will take items tonight from locked crates or machines inside a Smuggler's Bay (Modified), the End of Day screen shows an orange line under the Janitorial Service row naming the crate or machine and the items (e.g. \"in the Furnace, Performance Module, Efficiency Module\"). Items placed directly in the bay or in other containers (such as opened crates) aren't covered. Works from game VERSION 100-REV16 on.\n- Fixed: the Scavenger's Token trade now shows the Blackmarket Reputation the game actually gives, with the difficulty and the Blabbermouth perk applied, to up to two decimal places (e.g. \"Blackmarket Reputation +18.75\" on Hard Mode); it always said +25 before. The night report does the same, and a gain of less than 1 near the cap no longer drops out of the report.",
+      "description": "對應遊戲版本：正式版 1.0（VERSION 101-REV5）\n\n- 遊戲 VERSION 101-REV5 起，空白鑰匙卡（已破解）在每種語言都有了名稱，中文、日文、法文的名稱本身就帶括號。這三種語言的成交行，扣的權限改用方括號，例如「空白鑰匙卡（已破解）[扣醫療 ×2]」，不再兩組括號連在一起。\n\n**English**\n\nSupported game version: full release 1.0 (VERSION 101-REV5)\n\n- From game VERSION 101-REV5, the Hacked Blank Keycard has a name in every language, and in Chinese, Japanese and French that name already ends in brackets. In these three languages the trade line now shows the access used in square brackets, e.g. \"Carte piratée (vierge) [utilise santé x2]\", instead of a second pair of brackets.",
       "minPortRev": "13.2",
-      "sourceUrl": "https://github.com/dbfoxtw/probably-stolen-mods/releases/tag/exchange-preview-v2.6.0",
+      "sourceUrl": "https://github.com/dbfoxtw/probably-stolen-mods/releases/tag/exchange-preview-v2.7.1",
       "previewUrl": "https://images.steamusercontent.com/ugc/11483481835292657368/55FD4E23619C3ABDF2F74AC2DB93751EC2A5E401/",
       "downloadMode": "direct",
-      "filename": "ProbablyStolen-ExchangePreview-2.6.0.zip",
+      "filename": "ProbablyStolen-ExchangePreview-2.7.1.zip",
       "downloadUrls": [
-        "https://github.com/dbfoxtw/probably-stolen-mods/releases/download/exchange-preview-v2.6.0/ProbablyStolen-ExchangePreview-2.6.0.zip"
+        "https://github.com/dbfoxtw/probably-stolen-mods/releases/download/exchange-preview-v2.7.1/ProbablyStolen-ExchangePreview-2.7.1.zip"
       ],
-      "sha256": "538530da8995bc3f8616059901e43f0c7f0594c76b5fcb8014328dd49bf0d1a6",
+      "sha256": "83cb3f7d8a2d3cd2381757435d7cab23ccc252fdac397579149e6125632fcb2c",
       "testGuide": "启用重启后将地下交易所材料放入垃圾桶，悬停或点击查看夜间兑换预览是否正常显示；停用重启后确认存档完好。"
     },
     {
@@ -339,18 +339,19 @@
       "author": "kale98",
       "status": "testing",
       "summary": "检查物品真伪与瑕疵项、显示估价拆解，并提醒改造体与通缉犯。",
-      "description": "Nexus Mods 下载量榜首的正式版原生模组。所有功能可在齿轮设置中单独开关；注意与移植包内置的「物品详情」功能重叠，建议二选一。",
+      "description": "<br />鉴定助手（Appraisal Assistant）\n<br />English description below.\n\n<br />检查物品真伪与状态，查看正确估价，识别改造体和通缉顾客。鉴定助手会在你检查物品、接待顾客时提供额外信息，并可显示详细原因与价格计算过程。\n\n<br />本 Mod 会直接揭示鉴定结果和顾客身份，可能降低自行观察与推理的挑战。各项功能均可在设置中分别开关。\n\n<br />主要功能\n\n<br />\n\n<br />\n• 真伪鉴定：用放大镜检查免疫宁注射器、一包海明威香烟和食品券，查看鉴定结果和逐项检查。可开启详细说明，了解假冒、过期、损坏等问题的原因，以及应当检查的特征。\n\n<br />\n• 价值鉴定：显示鉴定时应填写的正确金额。使用原版计价规则的仿生机械手、等离子燃料匣和袋装肋排三明治还可展开计算明细。点击“填入估价”可填写金额，不会提交；也可在设置中开启默认关闭的“填入并提交”，一次点击完成填写与提交。填价和提交均需玩家主动点击。\n\n<br />\n• 改造体警告：改造体来到柜台时显示身份警告。可开启详细说明，查看实际观察到的外观、动作和已完整显示的台词线索；还可显示改造体压力，并在适用时提示按当前情况击杀或放走该顾客可能引发的灭绝或泛滥风险。\n\n<br />\n• 通缉犯警告：显示真实姓名、所属势力和举报奖励，并预览举报后立即发生的所属势力声望变化。\n\n<br />\n• 荧光莓品质：在荧光莓的物品提示中显示品质，也可显示单颗荧光莓对酿酒品质的贡献值。该数值不是整瓶酒的最终评分。\n\n<br />\n\n<br />安装与使用\n\n<br />本版本适用于 Steam 正式游戏，使用游戏原生模组系统，无需 MelonLoader。\n\n<br />\n\n<br />\n• 关闭游戏，下载本页面的安装包并解压。\n\n<br />\n• 在游戏安装目录的 Mods 文件夹中新建 kale.appraisal_assistant 文件夹，将包内文件直接放入其中。文件位置应为 Mods/kale.appraisal_assistant/AppraisalAssistant.dll 和 Mods/kale.appraisal_assistant/manifest.xml，不要额外嵌套一层文件夹。\n\n<br />\n• 启动游戏，在主菜单打开“改装件”，审核并启用鉴定助手，然后重启游戏、载入存档。\n\n<br />\n\n<br />用放大镜查看支持的物品；相关顾客来到柜台时，助手会显示警告。\n\n<br />更新：关闭游戏后，替换同一文件夹中的旧版文件，不要同时保留多个版本。\n\n<br />卸载：先在游戏中停用助手，再关闭游戏，删除 Mods 中的 kale.appraisal_assistant 文件夹。\n\n<br />如曾安装旧 Demo 版 ProbablyStolenInspector，请先停用旧版，避免重复窗口。N 网下载版与创意工坊版选择一种安装来源即可，无需重复安装。\n\n<br />右键点击游戏中的放大镜，即可打开助手设置。也可在主菜单“改装件”中找到鉴定助手，点击设置齿轮。右键入口可以关闭，各项功能可分别开关。\n\n<br />语言与兼容\n\n<br />支持简体中文、英文、日文、德文、法文、西班牙文、俄文和波兰文。默认跟随游戏语言。\n\n<br />其他 Mod 新增或修改的估价物品，在其计价规则受支持时可以显示总价。详细价格解析仅适用于使用原版计价规则的受支持原版物品。\n\n<br />交流与反馈\n\n<br />欢迎在本 N 网页面留言",
       "minPortRev": "13.2",
       "sourceUrl": "https://www.nexusmods.com/probablystolen/mods/69",
       "downloadMode": "webpage",
-      "downloadPageUrl": "https://www.nexusmods.com/probablystolen/mods/69",
+      "downloadPageUrl": "https://www.nexusmods.com/probablystolen/mods/69?tab=files",
       "downloadNotice": "在 Nexus Mods 页面打开 Files 标签页，选择适配正式版（非 MelonLoader）的最新 ZIP 手动下载，再回到启动器「模组」页导入。网站可能要求登录。",
       "testGuide": "记录设备型号、iOS 与移植包版本。导入并启用重启后，确认模组菜单无报错且核心功能生效；若加载失败，请开启 port-mod-diagnostics.enable 并反馈日志中的具体报错原因。",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "previewUrl": "https://staticdelivery.nexusmods.com/mods/9791/images/69/69-1790791836-1743456090.png",
       "conflicts": [
         "与移植包内置的「物品详情（Item Details）」功能重叠，建议不同时开启重复提示。"
-      ]
+      ],
+      "remoteUpdatedAt": "2026-12-10T18:44:30Z"
     },
     {
       "id": "hollow.client_demand_highlight",
@@ -600,15 +601,16 @@
       "author": "Kamakoto",
       "status": "verified",
       "summary": "在机器右上角与左下角展示运行状态和数值提示角标，支持齿轮设置自定义。",
-      "description": "与荧光莓鉴定角标同作者的正式版高人气模组，纯状态展示、无需快捷键。",
+      "description": "Show Machine's status",
       "minPortRev": "13.2",
       "sourceUrl": "https://www.nexusmods.com/probablystolen/mods/1439",
       "downloadMode": "webpage",
-      "downloadPageUrl": "https://www.nexusmods.com/probablystolen/mods/1439",
+      "downloadPageUrl": "https://www.nexusmods.com/probablystolen/mods/1439?tab=files",
       "downloadNotice": "在 Nexus Mods 页面打开 Files 标签页，选择适配正式版（非 MelonLoader）的最新 ZIP 手动下载，再回到启动器「模组」页导入。网站可能要求登录。",
       "testGuide": "记录设备型号、iOS 与移植包版本。导入并启用重启后，确认模组菜单无报错且核心功能生效；若加载失败，请开启 port-mod-diagnostics.enable 并反馈日志中的具体报错原因。",
-      "version": "1.0.23",
-      "previewUrl": "https://staticdelivery.nexusmods.com/mods/9791/images/1439/1439-1794552719-966548200.png"
+      "version": "1.0.28",
+      "previewUrl": "https://staticdelivery.nexusmods.com/mods/9791/images/1439/1439-1794552719-966548200.png",
+      "remoteUpdatedAt": "2026-12-09T06:23:14Z"
     },
     {
       "id": "sfi.betterrecorder",
@@ -2166,17 +2168,18 @@
       "author": "QSw0rDz",
       "nexusPopularity": 250,
       "nexusDownloads": 17338,
-      "version": "v1.1.5",
+      "version": "v1.2.0",
       "status": "testing",
       "summary": "《落魄千金-埃莉诺》是《可能是成人用品》的附属模组： 从原版那场意外开始，陪埃莉诺走过自由与囚禁，在军妓线与纯洁线之间做出选择，最终把她带回你的店里。",
-      "description": "《落魄千金-埃莉诺》是《可能是成人用品》的附属模组： 从原版那场意外开始，陪埃莉诺走过自由与囚禁，在军妓线与纯洁线之间做出选择，最终把她带回你的店里。",
+      "description": "Description\n<br />本模组深度魔改了游戏中的重要非玩家角色埃莉诺，并为她制作了【军妓线】与【纯洁线】的完整分支剧情。随着版本迭代，现已扩展至新家同居运营、新角色「诺埃尔」盲盒系统、70+ 件可穿戴服装与妆容系统、水槽真实水质与夜间自动化事项、四精液槽与避孕套联动，以及纯洁线专属的「母亲主线」与夜间地点「隐蔽的实验室」等大量内容。\n<br />\n<br />【！重要！】前置模组：\n<br />Probably Adult Goods（可能是成人用品）v1.2.0\n<br />Probably Adult Goods at Probably Stolen Nexus - mods and community\n<br />适配游戏版本：1.0.1.5\n<br />\n<br />Installation instructions\n<br />1. 将模组文件夹复制到游戏根目录下的 Mods&#92; 文件夹中（请确认 `fallen_heiress_eleanor.dll`、`manifest.xml`、`README.txt` 直接位于模组文件夹第一层，切勿出现「同名文件夹里再套一层同名文件夹」，否则游戏会拒绝激活）。\n<br />2. 启动游戏后，在模组列表中启用「落魄千金-埃莉诺 / Fallen Heiress - Eleanor」。\n<br />3. 升级版本时请先删除或移走旧版文件夹；正式版与开发版同 ID，不能同时启用。\n<br />4. 立绘兼容：兼容 Portrait Studio 等常规立绘更换模组，默认开启「商人立绘防抢」（可在 设置 → 模组选项 → 立绘 中关闭以交由第三方立绘管理器完全接管）。\n<br />5. 旧档与译文：首次在已有埃莉诺进度的旧档启用时默认会询问是否重置剧情（可在设置中关闭）；支持在模组目录下自建 `Localization/xx.csv` 覆盖或补充自定义译文。\n<br />\n<br />Main features\n<br />为了更好的游戏节奏，模组将埃莉诺的原版剧情整体前推了 20 天，正式内容将在完成埃莉诺的原版剧情后开启……\n<br />此外，现在还新增了互斥的开局特性【军妓之家】与【纯洁之家】（各 2 点、占 1 个特性槽），选中后可在开局直接携带初始物资与档案跳过前置剧情，立即进入对应线路的新家阶段。\n<br />\n<br />【第一章 自由与监禁】\n<br />· 纯洁线（纯爱线）：把数据盘还回去后，埃莉诺会因信任下层区的私人侦探而与母亲一同遭遇监禁。王尔德和他的线人将协助你分期保释埃莉诺，在筹集保释金期间你能陆续收到她在狱中的来信与纸条（包含 10/25/50/75 进度档位专属纸条与随机来信），听她倾诉狱中的生活。\n<br />· 军妓线：选择加入革命军后，埃莉诺会在名为自由的信仰光芒中坠入欲望的深渊。她会代表革命军与你建立长期交易，随着累计交易金额跨过各个阶段，你将逐步见证她放开身体的底线（一次跨越多档也会按顺序补齐每段转场剧情），直至被组织抛弃、由你在垃圾场找回她并带回店中收留。\n<br />· 不论你的选择如何，最终她都会来到店铺前请求你的收留；两条路线在后续新家阶段的对话台词、互动手感与专属系统截然不同。\n<br />\n<br />【第二章 新家与日常运营】\n<br />· 双线独立数值与常驻面板：\n<br />  - 纯洁线改用「亲密度」（0~2000，D~SSS 及 EX 档），取消堕落惩罚；军妓线则以「调教度」（0~2000，D~EX 档）为核心，仅由玩家主",
       "minPortRev": "13.2",
       "sourceUrl": "https://www.nexusmods.com/probablystolen/mods/1536",
       "nexusModId": "1536",
       "previewUrl": "https://staticdelivery.nexusmods.com/mods/9791/images/1536/1536-1795080609-427087609.png",
       "downloadMode": "webpage",
-      "downloadPageUrl": "https://www.nexusmods.com/probablystolen/mods/1536",
-      "downloadNotice": "在 Nexus Mods 页面打开 Files，选择作者提供的手动下载（网站可能要求登录），下载 ZIP 后回到启动器「模组」页导入。"
+      "downloadPageUrl": "https://www.nexusmods.com/probablystolen/mods/1536?tab=files",
+      "downloadNotice": "在 Nexus Mods 页面打开 Files，选择作者提供的手动下载（网站可能要求登录），下载 ZIP 后回到启动器「模组」页导入。",
+      "remoteUpdatedAt": "2026-12-11T13:27:00Z"
     },
     {
       "id": "nexus_1532",
@@ -2186,17 +2189,18 @@
       "author": "QSw0rDz",
       "nexusPopularity": 177,
       "nexusDownloads": 16188,
-      "version": "v1.1.4",
+      "version": "v1.2.0",
       "status": "testing",
       "summary": "《很可能是成人用品模组/probably_adult_goods》将允许你在这个压抑的空间站里买卖计生盒和硅胶玩具。毕竟「日」用品怎么能不算「日用品」呢？ 本模组新增「成人用品」品类，补齐可开箱的避孕套盒/避孕药盒、多种玩具，以及对应的商人",
-      "description": "《很可能是成人用品模组/probably_adult_goods》将允许你在这个压抑的空间站里买卖计生盒和硅胶玩具。毕竟「日」用品怎么能不算「日用品」呢？ 本模组新增「成人用品」品类，补齐可开箱的避孕套盒/避孕药盒、多种玩具，以及对应的商人货源、拾荒掉落与报纸行情",
+      "description": "Description\n<br />本模组为纯物品扩展，新增「成人用品」品类，并把避孕用品、玩具、收纳、商人与拾荒接进原版的买卖和报纸行情。贴图由 AI 起稿后按游戏画风手工重绘。\n<br />\n<br />当前版本（v1.2.0，游戏 1.0.1.5）在计生盒、玩具和收纳之外，补上了炫彩幻龙、密封使用过的避孕套、幻龙精液/爱液，以及一批 SM 教具。和《落魄千金-埃莉诺》一起玩时，两边都要用 v1.2.0：调教写上的爱液、接客产出的密封套，都由本模组负责显示、计价和清洗。\n<br />\n<br />扩展剧情模组：\n<br />Fallen Heiress - Eleanor（落魄千金-埃莉诺）\n<br /> Fallen Heiress - Eleanor at Probably Stolen Nexus - mods and community \n<br />\n<br />Installation instructions\n<br />1. 把整个文件夹放进游戏目录下的 Mods&#92;。请确认 probably_adult_goods.dll、manifest.xml、README.txt 直接位于模组文件夹第一层。\n<br />2. 启动游戏，在模组列表里启用「可能是成人用品 / Probably Adult Goods」。\n<br />3. 升级时先删掉或移走旧版文件夹，再放入 v1.2.0，进游戏后重新信任该模组（文件 hash 变了）。同 ID 只能启用一个。\n<br />4. 若同时使用《落魄千金-埃莉诺》，请把埃莉诺也升到 v1.2.0。只更新本模组时，已经沾上的爱液仍会按本版显示、计价和清洗。\n<br />\n<br />Main features\n<br />【计生】\n<br />· 避孕套盒Ⅰ/Ⅱ/Ⅲ型，以及对应的单只避孕套。原版「一盒瑞克斯」左键单击不转换；右键「使用」或双击「激活」会随机换成这三种盒子（约 10% / 30% / 60%），盒内随机 1~12 只。新盒子放得下才会消耗原来的盒子。\n<br />· 避孕药盒，用来收纳原版避孕药。\n<br />· 使用过的避孕套分两类：干涸套保留原名，活性为 0、含量约 25%~50%；密封套含量和活性正常，占 1×2。同规格的避孕套盒三种都收。悬停可以看到精液量、来源和活性。\n<br />\n<br />【玩具】\n<br />· 假阳具、幻龙、肛珠、肛塞、飞机杯、跳蛋、电动假阳具等。电动玩具可以装电池，装上电池后仍能出售。\n<br />· 幻龙Ⅰ~Ⅸ共 9 种基础型号，每种再有 5 个色系，合计 45 个炫彩变体，使用原图、不做滤镜。随机掉落时原色约 25%，五个色系各约 15%。Ⅱ型 / Ⅲ型占格为 2×5 / 2×6。\n<br />· 幻龙可以分别记录精液和爱液。爱液上限 50 ml，说明里显示毫升数。两种液体共用一张污渍图，同时存在时也只盖这一张。只有一种液体时售价为原价的 25%，两种都有时为 6.25%。把含水容器拖到幻龙上可以清洗：1 ml 液体消耗 50 ml 水，先洗精液，再洗爱液。垃圾场捡到的幻龙有较高概率已经沾着精液。\n<br />· 新增 10 件 SM 教具：肛钩、拘束臂套、手铐、三色口球、骨形口塞、呼吸控制面罩、开口环、口交开口器，与原有锁精环同属「SM教具」。\n<br />\n<br />【收纳、商人与拾荒】\n<br />· 可升级的「成人物品」收纳箱：读档会恢复升级后的尺寸，储物舱、背包、隐藏区、员工背包、售货机、垃圾桶、档案箱里的柜子也会跟着恢",
       "minPortRev": "13.2",
       "sourceUrl": "https://www.nexusmods.com/probablystolen/mods/1532",
       "nexusModId": "1532",
       "previewUrl": "https://staticdelivery.nexusmods.com/mods/9791/images/1532/1532-1795052141-262849421.png",
       "downloadMode": "webpage",
-      "downloadPageUrl": "https://www.nexusmods.com/probablystolen/mods/1532",
-      "downloadNotice": "在 Nexus Mods 页面打开 Files，选择作者提供的手动下载（网站可能要求登录），下载 ZIP 后回到启动器「模组」页导入。"
+      "downloadPageUrl": "https://www.nexusmods.com/probablystolen/mods/1532?tab=files",
+      "downloadNotice": "在 Nexus Mods 页面打开 Files，选择作者提供的手动下载（网站可能要求登录），下载 ZIP 后回到启动器「模组」页导入。",
+      "remoteUpdatedAt": "2026-12-11T13:28:32Z"
     }
   ]
 }
