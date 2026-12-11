@@ -8,19 +8,19 @@
       "downloadCount": 0,
       "name": "交易所预览 Exchange Preview",
       "author": "dbfoxtw",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "status": "testing",
       "summary": "在夜间清理前预览地下交易所的兑换结果。",
-      "description": "對應遊戲版本：正式版 1.0（VERSION 100-REV13，也支援 beta 分支的 100-REV16）\n\n- 新設定「走私者暗格（改進）防呆」（預設開）：走私者暗格（改進）裡，上鎖的箱子或機器裡有東西今晚會被交易所收走時，結束一天的畫面在清潔服務那一列下面用橘字提醒，寫出是哪個箱子、哪台機器裡的什麼（例如「熔爐裡的性能模組、效率模組」）。直接放在暗格裡的東西、其他容器（例如打開過的箱子）裡的東西不提醒。遊戲 VERSION 100-REV16 起才有作用。\n- 修正：拾荒者信物那筆交換的黑市聲望照遊戲實際加的寫，算進難度與開局特性「大嘴巴」，最多兩位小數（例如困難模式「黑市聲望 +18.75」）；原本一律寫 +25。夜間報告也一樣，快到上限時加不到 1 點的那筆不會再從報告消失。\n\n**English**\n\nSupported game version: full release 1.0 (VERSION 100-REV13; the 100-REV16 beta branch is also supported)\n\n- New \"Smuggler's Bay (Modified) warning\" setting (on by default): when the Exchange will take items tonight from locked crates or machines inside a Smuggler's Bay (Modified), the End of Day screen shows an orange line under the Janitorial Service row naming the crate or machine and the items (e.g. \"in the Furnace, Performance Module, Efficiency Module\"). Items placed directly in the bay or in other containers (such as opened crates) aren't covered. Works from game VERSION 100-REV16 on.\n- Fixed: the Scavenger's Token trade now shows the Blackmarket Reputation the game actually gives, with the difficulty and the Blabbermouth perk applied, to up to two decimal places (e.g. \"Blackmarket Reputation +18.75\" on Hard Mode); it always said +25 before. The night report does the same, and a gain of less than 1 near the cap no longer drops out of the report.",
+      "description": "對應遊戲版本：正式版 1.0（VERSION 100-REV13，也支援 beta 分支的 101-REV4）\n\n- 支援遊戲 VERSION 101-REV3 起的新規則：垃圾桶裡駭改空白鑰匙卡存的權限可以代替鑰匙卡付交換（先用真的鑰匙卡；指揮的權限要等每筆交換都輪過一次，才補給還缺卡的那幾筆）。提示、垃圾桶紙條和結束一天的提醒照這個規則算，成交行寫出扣了什麼權限，例如「一次性鑰匙卡（醫療）×2、駭改空白鑰匙卡（扣醫療 ×2）→ 醫療艙物資箱」。\n- 修正：遊戲 VERSION 101-REV3 起，夜間報告的交易所那行不見了。\n- 裝了地下交易所加次時：它只算真的鑰匙卡，駭改空白鑰匙卡存的權限不會拿來付，提示會多一行說明。\n- 相容性的細節與遊戲本身的行為：https://steamcommunity.com/workshop/filedetails/discussion/3829028450/573807881774832551/\n\n**English**\n\nSupported game version: full release 1.0 (VERSION 100-REV13; the 101-REV4 beta branch is also supported)\n\n- Updated for the new rules from game VERSION 101-REV3: a Hacked Blank Keycard's stored access in the trash can pays for keycard trades in place of keycards (real keycards first; Command access only goes to trades still short after every trade has had its turn). The tooltip, trash can note and end of day reminder follow these rules, and the trade line shows the access used, e.g. \"Disposable Keycard (Medical) x2, Hacked Blank Keycard (uses Medical x2) for Medical Bay Supply Crate\".\n- Fixed: from game VERSION 101-REV3, the night report's Exchange line was missing.\n- With Nightly Exchange Trades: it only counts real keycards, so a Hacked Blank Keycard's stored access isn't used; the tooltip says so in an extra line.\n- Compatibility details and the game's own behavior: https://steamcommunity.com/workshop/filedetails/discussion/3829028450/573807881774832420/",
       "minPortRev": "13.2",
-      "sourceUrl": "https://github.com/dbfoxtw/probably-stolen-mods/releases/tag/exchange-preview-v2.6.0",
+      "sourceUrl": "https://github.com/dbfoxtw/probably-stolen-mods/releases/tag/exchange-preview-v2.7.0",
       "previewUrl": "https://images.steamusercontent.com/ugc/11483481835292657368/55FD4E23619C3ABDF2F74AC2DB93751EC2A5E401/",
       "downloadMode": "direct",
-      "filename": "ProbablyStolen-ExchangePreview-2.6.0.zip",
+      "filename": "ProbablyStolen-ExchangePreview-2.7.0.zip",
       "downloadUrls": [
-        "https://github.com/dbfoxtw/probably-stolen-mods/releases/download/exchange-preview-v2.6.0/ProbablyStolen-ExchangePreview-2.6.0.zip"
+        "https://github.com/dbfoxtw/probably-stolen-mods/releases/download/exchange-preview-v2.7.0/ProbablyStolen-ExchangePreview-2.7.0.zip"
       ],
-      "sha256": "538530da8995bc3f8616059901e43f0c7f0594c76b5fcb8014328dd49bf0d1a6",
+      "sha256": "4d41f773b526b78d1c43982f545ac8f9b9bd863bbe36c86503865ed531dfd6df",
       "testGuide": "启用重启后将地下交易所材料放入垃圾桶，悬停或点击查看夜间兑换预览是否正常显示；停用重启后确认存档完好。"
     },
     {
@@ -339,18 +339,19 @@
       "author": "kale98",
       "status": "testing",
       "summary": "检查物品真伪与瑕疵项、显示估价拆解，并提醒改造体与通缉犯。",
-      "description": "Nexus Mods 下载量榜首的正式版原生模组。所有功能可在齿轮设置中单独开关；注意与移植包内置的「物品详情」功能重叠，建议二选一。",
+      "description": "<br />鉴定助手（Appraisal Assistant）\n<br />English description below.\n\n<br />检查物品真伪与状态，查看正确估价，识别改造体和通缉顾客。鉴定助手会在你检查物品、接待顾客时提供额外信息，并可显示详细原因与价格计算过程。\n\n<br />本 Mod 会直接揭示鉴定结果和顾客身份，可能降低自行观察与推理的挑战。各项功能均可在设置中分别开关。\n\n<br />主要功能\n\n<br />\n\n<br />\n• 真伪鉴定：用放大镜检查免疫宁注射器、一包海明威香烟和食品券，查看鉴定结果和逐项检查。可开启详细说明，了解假冒、过期、损坏等问题的原因，以及应当检查的特征。\n\n<br />\n• 价值鉴定：显示鉴定时应填写的正确金额。使用原版计价规则的仿生机械手、等离子燃料匣和袋装肋排三明治还可展开计算明细。点击“填入估价”可填写金额，不会提交；也可在设置中开启默认关闭的“填入并提交”，一次点击完成填写与提交。填价和提交均需玩家主动点击。\n\n<br />\n• 改造体警告：改造体来到柜台时显示身份警告。可开启详细说明，查看实际观察到的外观、动作和已完整显示的台词线索；还可显示改造体压力，并在适用时提示按当前情况击杀或放走该顾客可能引发的灭绝或泛滥风险。\n\n<br />\n• 通缉犯警告：显示真实姓名、所属势力和举报奖励，并预览举报后立即发生的所属势力声望变化。\n\n<br />\n• 荧光莓品质：在荧光莓的物品提示中显示品质，也可显示单颗荧光莓对酿酒品质的贡献值。该数值不是整瓶酒的最终评分。\n\n<br />\n\n<br />安装与使用\n\n<br />本版本适用于 Steam 正式游戏，使用游戏原生模组系统，无需 MelonLoader。\n\n<br />\n\n<br />\n• 关闭游戏，下载本页面的安装包并解压。\n\n<br />\n• 在游戏安装目录的 Mods 文件夹中新建 kale.appraisal_assistant 文件夹，将包内文件直接放入其中。文件位置应为 Mods/kale.appraisal_assistant/AppraisalAssistant.dll 和 Mods/kale.appraisal_assistant/manifest.xml，不要额外嵌套一层文件夹。\n\n<br />\n• 启动游戏，在主菜单打开“改装件”，审核并启用鉴定助手，然后重启游戏、载入存档。\n\n<br />\n\n<br />用放大镜查看支持的物品；相关顾客来到柜台时，助手会显示警告。\n\n<br />更新：关闭游戏后，替换同一文件夹中的旧版文件，不要同时保留多个版本。\n\n<br />卸载：先在游戏中停用助手，再关闭游戏，删除 Mods 中的 kale.appraisal_assistant 文件夹。\n\n<br />如曾安装旧 Demo 版 ProbablyStolenInspector，请先停用旧版，避免重复窗口。N 网下载版与创意工坊版选择一种安装来源即可，无需重复安装。\n\n<br />右键点击游戏中的放大镜，即可打开助手设置。也可在主菜单“改装件”中找到鉴定助手，点击设置齿轮。右键入口可以关闭，各项功能可分别开关。\n\n<br />语言与兼容\n\n<br />支持简体中文、英文、日文、德文、法文、西班牙文、俄文和波兰文。默认跟随游戏语言。\n\n<br />其他 Mod 新增或修改的估价物品，在其计价规则受支持时可以显示总价。详细价格解析仅适用于使用原版计价规则的受支持原版物品。\n\n<br />交流与反馈\n\n<br />欢迎在本 N 网页面留言",
       "minPortRev": "13.2",
       "sourceUrl": "https://www.nexusmods.com/probablystolen/mods/69",
       "downloadMode": "webpage",
-      "downloadPageUrl": "https://www.nexusmods.com/probablystolen/mods/69",
+      "downloadPageUrl": "https://www.nexusmods.com/probablystolen/mods/69?tab=files",
       "downloadNotice": "在 Nexus Mods 页面打开 Files 标签页，选择适配正式版（非 MelonLoader）的最新 ZIP 手动下载，再回到启动器「模组」页导入。网站可能要求登录。",
       "testGuide": "记录设备型号、iOS 与移植包版本。导入并启用重启后，确认模组菜单无报错且核心功能生效；若加载失败，请开启 port-mod-diagnostics.enable 并反馈日志中的具体报错原因。",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "previewUrl": "https://staticdelivery.nexusmods.com/mods/9791/images/69/69-1790791836-1743456090.png",
       "conflicts": [
         "与移植包内置的「物品详情（Item Details）」功能重叠，建议不同时开启重复提示。"
-      ]
+      ],
+      "remoteUpdatedAt": "2026-12-10T18:44:30Z"
     },
     {
       "id": "hollow.client_demand_highlight",
