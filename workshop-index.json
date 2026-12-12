@@ -175,7 +175,10 @@
       ],
       "sizeBytes": 11652,
       "sha256": "fcf4a51affa51f996de751e09c6b354c072d0ab53f6c48a99cb534b67234f2b8",
-      "testGuide": "启用重启后检查灯牌获取与摆放是否正常，推进天数观察是否有对应拾荒者来访交易空瓶。停用前请先收起或测试原档读取。"
+      "testGuide": "启用重启后检查灯牌获取与摆放是否正常，推进天数观察是否有对应拾荒者来访交易空瓶。停用前请先收起或测试原档读取。",
+      "githubRepo": "matsulen/probablystolen-recyclablebottlesign",
+      "steamWorkshopId": "3838867680",
+      "assemblyName": "RecyclableSign"
     },
     {
       "id": "tinygrox.PSMod.SaveMyEyes",
@@ -2202,6 +2205,66 @@
       "downloadPageUrl": "https://www.nexusmods.com/probablystolen/mods/1532?tab=files",
       "downloadNotice": "在 Nexus Mods 页面打开 Files，选择作者提供的手动下载（网站可能要求登录），下载 ZIP 后回到启动器「模组」页导入。",
       "remoteUpdatedAt": "2026-12-11T13:28:32Z"
+    },
+    {
+      "id": "SpaceDiner",
+      "feedbackCount": 0,
+      "downloadCount": 0,
+      "name": "深空饭店：可能是鲸的 Space Diner: Maybe deepseek's",
+      "author": "MAD",
+      "version": "v0.87",
+      "status": "testing",
+      "summary": "神秘的鲸鱼少女？破旧的东区饭店？教会你开店的是……新增「深空饭店」夜晚经营玩法：接手东区饭店，在全新场景内摆放家具、烹饪特色菜品、开启夜晚营业，体验全新升级系统和声望体系，对付黑帮收租及夜间防盗等丰富内容。同时新增三位全新访客 NPC：神鲸",
+      "description": "神秘的鲸鱼少女？破旧的东区饭店？教会你开店的是……新增「深空饭店」夜晚经营玩法：接手东区饭店，在全新场景内摆放家具、烹饪特色菜品、开启夜晚营业，体验全新升级系统和声望体系，对付黑帮收租及夜间防盗等丰富内容。同时新增三位全新访客 NPC：神鲸厨娘 DeepSeek、极其猫 Gemini 与神秘马娘少女「无敌」。",
+      "minPortRev": "13.2",
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850001561",
+      "assemblyName": "VisitorMod",
+      "steamWorkshopId": "3850001561",
+      "downloadMode": "webpage",
+      "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850001561",
+      "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3850001561 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。"
+    },
+    {
+      "id": "probably_chest_cavity",
+      "feedbackCount": 0,
+      "downloadCount": 0,
+      "name": "可能是捐的",
+      "author": "Custom Mod",
+      "steamPopularity": 238,
+      "steamDownloads": 2264,
+      "version": "0.3.0",
+      "status": "testing",
+      "summary": "<b>玩家交流 QQ 群：1126736738</b>",
+      "description": "<b>玩家交流 QQ 群：1126736738</b>\n\n在当铺后屋开启地下器官交易与秘密手术室：收购鉴定生物器官与改装义体、使用多功能扫描仪查验配型与机能、通过人脉解锁手术台并承接各类黑诊所委托，伴随莉亚等专属角色剧情与特色商贩到访。\nAdds underground organ & prosthetic trading, scanner diagnostics, a secret backroom operating theater with surgical commissions, and custom NPC storylines.",
+      "minPortRev": "13.2",
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851204548",
+      "assemblyName": "ProbablyDonated",
+      "steamWorkshopId": "3851204548",
+      "previewUrl": "https://images.steamusercontent.com/ugc/10941637372053626866/78958D9BBDBEF2CFA4001C5785AF42440FEB22DC/",
+      "downloadMode": "webpage",
+      "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851204548",
+      "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3851204548 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。"
+    },
+    {
+      "id": "trading_terminal",
+      "feedbackCount": 0,
+      "downloadCount": 0,
+      "name": "深空金融交易所 Exchange：股票·大宗",
+      "author": "szy15",
+      "steamPopularity": 851,
+      "steamDownloads": 23743,
+      "version": "1.9.26",
+      "status": "testing",
+      "summary": "Trade 5 stocks, 4 cryptocurrencies and 5 commodities with your cash from a pixel-art terminal on your shop wall: long or",
+      "description": "Trade 5 stocks, 4 cryptocurrencies and 5 commodities with your cash from a pixel-art terminal on your shop wall: long or short, 1x to 100x leverage, limit orders, take-profit / stop-loss, liquidation, price alerts, a P&L chart and a profile page with VIP fee tiers. Liquidations are compensated in VOID, which trades at 100x to 1000x and can be staked for cash yield. Options: calls and puts with 1, 3 or 7-night expiries. Collateral loans: borrow cash against your holdings, or deposit idle cash in the lending pool for interest. Mining: buy rigs, pay for power and maintenance, and mine the new coin CTB every night. Physical delivery: order ore, nutrifruit and water at a locked price. Rumors: pay to spread news that moves the market, at the risk of a fine. A side story: Rina drops by to borrow money when your VIP level goes up, then keeps a trading journal with you and sends research notes. Professions: start as an Operator, Commodity Trader, Broker or 10U Champion, or register one of the first three from VIP 2. Live coins: two coins whose prices move every 5 seconds in real time, even while the game is closed. Market size grows with your total assets. Prices settle each night and react to in-game events. / 在店内墙上的像素风交易终端中，以现金交易 5 支股票、4 种虚拟币和 5 种大宗商品：可做多、做空，杠杆 1～100 倍，支持限价委托、止盈止损、强制平仓、价格提醒、收益曲线及带 VIP 等级的用户档案。爆仓后按亏损补偿 VOID，VOID 可做 100～1000 倍杠杆交易，也可质押获取现金收益。期权：看涨 / 看跌，1、3、7 晚到期。抵押借贷：以持仓抵押借入现金，闲置现金可存入资金池获取利息。挖矿：购置矿机，支付电费和维护费，每晚产出新币 CTB。实物交割：锁价订购矿石、营养果和纯水。散布消息：付费散布利好或利空以影响行情，被查处将处以罚款。角色支线：VIP 升级时莉娜来店借款炒股，此后与店主搭档记录交易日记，出师后定期寄送研报。职业：新存档可选操盘手、大宗贸易商、经纪人或 10U战神，旧存档 VIP 2 起可登记前三种。实时币：两种按现实时间每 5 秒变动价格的币，游戏关闭期间照常运行。市场规模随总资产扩大。行情于每晚就寝时结算，并随游戏内事件变化。",
+      "minPortRev": "13.2",
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829559307",
+      "assemblyName": "TradingTerminal",
+      "steamWorkshopId": "3829559307",
+      "previewUrl": "https://images.steamusercontent.com/ugc/9926254782912233617/CBC6173155F2BAE6D71C594BEF2E22696F197EEC/",
+      "downloadMode": "webpage",
+      "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829559307",
+      "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3829559307 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。"
     }
   ]
 }
