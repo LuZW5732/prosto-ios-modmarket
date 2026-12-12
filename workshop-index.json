@@ -436,18 +436,19 @@
       "author": "bytevoid",
       "status": "testing",
       "summary": "全仓框选高亮当前顾客愿购物品，并为违禁品与赃物加上细线标记。",
-      "description": "Nexus Mods 近期高频更新的正式版原生模组，可作为客户需求高亮的替代方案。",
+      "description": "1.5.3 - Works with the Scrapper update (game 1.0.1.5)\n<br />\n<br />A customer walks in and you know right away what you can sell them. Everything they'd buy gets a frame, no matter where it is in your inventory.\n<br />\n<br />Features\n<br />\n\n<br />\n• Customer frames use the game's own buying check. Optional: only items within their budget. Water is always marked, since you can pour it into smaller containers.[/*]\n<br />\n• Contraband (red) and stolen goods (orange) get a thin line when security is due today or standing at your counter. Also inside smuggler boxes. Can be set to always or off.[/*]\n<br />\n• Containers get a small colored corner when something marked is inside, so you don't have to open every box.[/*]\n<br />\n• Frames follow the real shape of an item, also rotated, flipped or L-shaped ones.[/*]\n<br />\n• Cyberpunk look with glow, running light and glitch, or just a plain line.[/*]\n<br />\n• The main settings are also in the game's Options menu. Colors, thickness, opacity and effects are in the mod settings.[/*]\n<br />\n\n<br />Settings are available in all eight game languages and follow the language you play in.\n<br />\n<br />Installation\n<br />Extract into ...&#92;steamapps&#92;common&#92;Probably Stolen&#92;Mods, enable the mod in the main menu under Mods and restart the game.\n<br />\n<br />Uninstall\n<br />Delete the RequestedHighlighting folder in Mods.\n<br />\n<br />AI\n<br />The code and this page were written with AI (Claude). I came up with the features and tested",
       "minPortRev": "13.2",
       "sourceUrl": "https://www.nexusmods.com/probablystolen/mods/1340",
       "downloadMode": "webpage",
-      "downloadPageUrl": "https://www.nexusmods.com/probablystolen/mods/1340",
+      "downloadPageUrl": "https://www.nexusmods.com/probablystolen/mods/1340?tab=files",
       "downloadNotice": "在 Nexus Mods 页面打开 Files 标签页，选择适配正式版（非 MelonLoader）的最新 ZIP 手动下载，再回到启动器「模组」页导入。网站可能要求登录。",
       "testGuide": "记录设备型号、iOS 与移植包版本。导入并启用重启后，确认模组菜单无报错且核心功能生效；若加载失败，请开启 port-mod-diagnostics.enable 并反馈日志中的具体报错原因。",
-      "version": "1.5.2",
+      "version": "1.5.3",
       "previewUrl": "https://staticdelivery.nexusmods.com/mods/9791/images/1340/1340-1794738339-1186340518.jpg",
       "conflicts": [
         "与「ClientDemandHighlight / Demand Highlight」同类，建议只启用其一。"
-      ]
+      ],
+      "remoteUpdatedAt": "2026-12-12T11:34:10Z"
     },
     {
       "id": "helloef.aug_not_wiped_out",
@@ -2168,7 +2169,7 @@
       "author": "QSw0rDz",
       "nexusPopularity": 250,
       "nexusDownloads": 17338,
-      "version": "v1.2.0",
+      "version": "v1.2.1",
       "status": "testing",
       "summary": "《落魄千金-埃莉诺》是《可能是成人用品》的附属模组： 从原版那场意外开始，陪埃莉诺走过自由与囚禁，在军妓线与纯洁线之间做出选择，最终把她带回你的店里。",
       "description": "Description\n<br />本模组深度魔改了游戏中的重要非玩家角色埃莉诺，并为她制作了【军妓线】与【纯洁线】的完整分支剧情。随着版本迭代，现已扩展至新家同居运营、新角色「诺埃尔」盲盒系统、70+ 件可穿戴服装与妆容系统、水槽真实水质与夜间自动化事项、四精液槽与避孕套联动，以及纯洁线专属的「母亲主线」与夜间地点「隐蔽的实验室」等大量内容。\n<br />\n<br />【！重要！】前置模组：\n<br />Probably Adult Goods（可能是成人用品）v1.2.0\n<br />Probably Adult Goods at Probably Stolen Nexus - mods and community\n<br />适配游戏版本：1.0.1.5\n<br />\n<br />Installation instructions\n<br />1. 将模组文件夹复制到游戏根目录下的 Mods&#92; 文件夹中（请确认 `fallen_heiress_eleanor.dll`、`manifest.xml`、`README.txt` 直接位于模组文件夹第一层，切勿出现「同名文件夹里再套一层同名文件夹」，否则游戏会拒绝激活）。\n<br />2. 启动游戏后，在模组列表中启用「落魄千金-埃莉诺 / Fallen Heiress - Eleanor」。\n<br />3. 升级版本时请先删除或移走旧版文件夹；正式版与开发版同 ID，不能同时启用。\n<br />4. 立绘兼容：兼容 Portrait Studio 等常规立绘更换模组，默认开启「商人立绘防抢」（可在 设置 → 模组选项 → 立绘 中关闭以交由第三方立绘管理器完全接管）。\n<br />5. 旧档与译文：首次在已有埃莉诺进度的旧档启用时默认会询问是否重置剧情（可在设置中关闭）；支持在模组目录下自建 `Localization/xx.csv` 覆盖或补充自定义译文。\n<br />\n<br />Main features\n<br />为了更好的游戏节奏，模组将埃莉诺的原版剧情整体前推了 20 天，正式内容将在完成埃莉诺的原版剧情后开启……\n<br />此外，现在还新增了互斥的开局特性【军妓之家】与【纯洁之家】（各 2 点、占 1 个特性槽），选中后可在开局直接携带初始物资与档案跳过前置剧情，立即进入对应线路的新家阶段。\n<br />\n<br />【第一章 自由与监禁】\n<br />· 纯洁线（纯爱线）：把数据盘还回去后，埃莉诺会因信任下层区的私人侦探而与母亲一同遭遇监禁。王尔德和他的线人将协助你分期保释埃莉诺，在筹集保释金期间你能陆续收到她在狱中的来信与纸条（包含 10/25/50/75 进度档位专属纸条与随机来信），听她倾诉狱中的生活。\n<br />· 军妓线：选择加入革命军后，埃莉诺会在名为自由的信仰光芒中坠入欲望的深渊。她会代表革命军与你建立长期交易，随着累计交易金额跨过各个阶段，你将逐步见证她放开身体的底线（一次跨越多档也会按顺序补齐每段转场剧情），直至被组织抛弃、由你在垃圾场找回她并带回店中收留。\n<br />· 不论你的选择如何，最终她都会来到店铺前请求你的收留；两条路线在后续新家阶段的对话台词、互动手感与专属系统截然不同。\n<br />\n<br />【第二章 新家与日常运营】\n<br />· 双线独立数值与常驻面板：\n<br />  - 纯洁线改用「亲密度」（0~2000，D~SSS 及 EX 档），取消堕落惩罚；军妓线则以「调教度」（0~2000，D~EX 档）为核心，仅由玩家主",
@@ -2179,7 +2180,7 @@
       "downloadMode": "webpage",
       "downloadPageUrl": "https://www.nexusmods.com/probablystolen/mods/1536?tab=files",
       "downloadNotice": "在 Nexus Mods 页面打开 Files，选择作者提供的手动下载（网站可能要求登录），下载 ZIP 后回到启动器「模组」页导入。",
-      "remoteUpdatedAt": "2026-12-11T13:27:00Z"
+      "remoteUpdatedAt": "2026-12-12T10:06:55Z"
     },
     {
       "id": "nexus_1532",
