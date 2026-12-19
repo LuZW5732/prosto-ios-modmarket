@@ -1756,25 +1756,6 @@
       "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3828910575 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。"
     },
     {
-      "id": "steam_3839990414",
-      "feedbackCount": 0,
-      "downloadCount": 0,
-      "name": "深空荡铺：可能是麦的",
-      "author": "Steam Workshop",
-      "steamPopularity": 2459,
-      "steamDownloads": 45330,
-      "status": "testing",
-      "summary": "《深空当铺：可能是偷的》立绘替换 mod · v1.0.3（正式版）\n\n【本次更新 · v1.0.3】\n· 修复埃莉诺 4 条台词显示错位（正文里误带台词 key / key 里混入正文）\n· 移除「让位给立绘管理器」开关：改为自动识别，被",
-      "description": "《深空当铺：可能是偷的》立绘替换 mod · v1.0.3（正式版）\n\n【本次更新 · v1.0.3】\n· 修复埃莉诺 4 条台词显示错位（正文里误带台词 key / key 里混入正文）\n· 移除「让位给立绘管理器」开关：改为自动识别，被管理器接管的客户自动让位，其余照常铺图与逐句换脸\n· 「关闭像素完美」改为默认不开启：为避免删除模组后出现贴图错位，1920×1080p 的玩家请到 设置 → 显示 里手动开启\n\n【作者】\n绘图：小小苓、不知所云的神兽咩、小小社\n程序：Aggressive153+DeepSeek\n\n把游戏里能出场的 NPC 立绘全部换成新绘制的插画，通缉令、杰克逊博士店铺场景图全量替换。微调新立绘的台词，并提供可切换的新版台词。不修改任何游戏文件，全部运行时替换，不依赖其他 mod。\n\n【内容】\n· 全立绘覆盖：剧情 NPC、通缉犯 1~9、上层区／下层区／拾荒者／商人／农夫／厨师／工程师／医护／科研／治安部／革命军／改造体，以及程大娘（未出现）、屠夫、特务、黑市商人等特殊角色\n· 部分对话差分（同一角色逐句换表情）\n· 场景图及卡片、夜晚目的地大图与小图\n· 台词两套：原版微调 57 条 / 新版 548 条\n· 15 盘磁带 + 下层区音乐商人\n· 默认关闭游戏的「像素完美相机」；模组默认适配 2K 分辨率，1080P 需在 设置 → 显示 里打开这一选项\n\n【设置项（设置 → 显示）】\n· 关闭像素完美（1080p 建议开）\n· 台词版本（原版 / 原版微调 / 新版）\n· 杰克逊博士商店背景（原版微调 / 新版）\n· 关闭磁带商人\n\n【兼容性】\n与立绘管理器（Portrait Studio 等）同用时无需额外设置：被管理器接管的那位客户会自动让位。\n对应游戏版本 0.46D，无前置 mod，不占用额外能力。请勿和别的立绘替换 mod 同时启用，两者会互相覆盖。贴图按需加载，正常游玩显存占用大约 100~250 MB。\n※ 目前已知和部分模组有冲突，可加群 1131848712 或在评论区反馈，后续会做适配和优化。\n\n【关于模组】\n立绘、插图由画师生成；文本改写、贴图管线与运行时替换由作者与 AI 协助完成。所有贴图都是运行时替换，不含也不修改任何游戏原始资源。\n※ 由于测试难度问题，特殊人物任务线只测了部分，如遇到串贴图的问题也欢迎反馈。",
-      "minPortRev": "13.2",
-      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3839990414",
-      "steamWorkshopId": "3839990414",
-      "previewUrl": "https://images.steamusercontent.com/ugc/17636032747011827395/CF41E03A3F341E1032D48EFC7B7BEA995615EA38/",
-      "downloadMode": "webpage",
-      "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3839990414",
-      "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3839990414 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。"
-    },
-    {
       "id": "steam_3834226532",
       "feedbackCount": 0,
       "downloadCount": 0,
@@ -2339,6 +2320,27 @@
       "downloadMode": "webpage",
       "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836491237",
       "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3836491237 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。"
+    },
+    {
+      "id": "PortraitRetextureEdgeFix",
+      "feedbackCount": 0,
+      "downloadCount": 0,
+      "name": "可能是麦的",
+      "author": "小小苓、Aggressive153+DeepSeek",
+      "steamPopularity": 351,
+      "steamDownloads": 5788,
+      "version": "2.0.2",
+      "status": "testing",
+      "summary": "<![CDATA[",
+      "description": "<![CDATA[\n《深空当铺：可能是偷的》立绘替换 mod ·「可能是麦的」全量包 · v2.0.2\n\n【本次更新 · v2.0.2】\n· 新工坊条目名称改为「可能是麦的」；换用新封面\n· 内容同 v2.0.1（新版台词已拆为独立 mod《深空荡铺·新版台词》PortraitRetextureNewLines；全量包只保留原版微调 57 条 + 预制体文本 1 条）\n\n【v2.0.1 · 新版台词拆分】\n· 新版台词（lines_new.tsv，2,131 条）已拆分为独立 mod《深空荡铺·新版台词》（ID: PortraitRetextureNewLines）\n· 本全量包只保留「原版微调」57 条（lines.tsv）+ 预制体文本 1 条（prefab_text.tsv）；不再包含 lines_new.tsv，设置里也不再有「新版」档\n· 想用新版台词：另装并启用《深空荡铺·新版台词》（可与本包同时启用；启用即新版，覆盖本包原版微调的 57 条）\n· 不装/禁用台词包：本包按 设置 → 显示 → 台词版本（原版 / 原版微调，默认原版微调）走\n· 独立《深空荡铺·新版台词》含成人向/性暗示文本（非 SFW），请按 Steam 内容分级与社区规则使用；本全量包自带的原版微调不含成人文本\n\n【内容】\n· 全立绘覆盖：剧情 NPC、通缉犯 1~9、上层区／下层区／拾荒者／商人／农夫／厨师／工程师／医护／科研／治安部／革命军／改造体，以及程大娘（未出现）、屠夫、特务、黑市商人等特殊角色\n· 部分对话差分（同一角色逐句换表情）\n· 场景图及卡片、夜晚目的地大图与小图\n· 原版微调 57 条（只修性别/称呼等小改）；新版 2,131 条在独立 mod《深空荡铺·新版台词》\n· 15 盘磁带 + 下层区音乐商人\n· 立绘池/撞脸修正：医护、药商、科学家分池；矿工/冰矿工专用 miner1/miner2；商人、长者走 ClientSpriteVariety；特务 operative 独立贴图；快速撵人串贴图修复；移除立绘管理器接管自动判断（v1.0.5~v1.0.9）\n· 「关闭像素完美相机」默认不开启（避免删模组后错位）；模组默认适配 2K 分辨率，1080P 建议在 设置 → 显示 里手动开启\n\n【设置项（设置 → 显示）】\n· 关闭像素完美（1080p 建议开）\n· 台词版本（原版 / 原版微调）\n· 杰克逊博士商店背景（原版微调 / 新版）\n· 关闭磁带商人\n\n【兼容性】\n与立绘管理器（Portrait Studio 等）同用时：本模组不自行判断/让位，兼容交给立绘管理器那一侧（可配合 PortraitStudioFix）；其余情况照常铺图与逐句换脸。\n可与独立台词 mod《深空荡铺·新版台词》（PortraitRetextureNewLines）同时启用：本包负责立绘/场景/磁带/设置/原版微调，台词包负责新版 2,131 条；台词包启用时新版优先（57 条原版微调全部被新版覆盖）。独立台词包含成人向文本，请按内容分级使用。\n对应游戏版本 0.46D，无前置 mod，不占用额外能力。请勿和别的立绘替换 mod 同时启用，两者会互相覆盖。贴图按需加载，正常游玩显存占用大约 100~250 MB。\n※ 目前已知和部分模组有冲突，可加群 1131848712 或在评论区反馈，后续会做适配和优化。\n\n【作者】\n绘图：小小苓、不知所云的神兽咩、小小社\n程序：Aggressive153+DeepSeek\n\n【关于模组】\n立绘、插图由画师生成；贴图管线与运行时替换由作者与 AI 协助完成。所有贴图都是运行时替换，不含也不修改任何游戏原始资源。\n※ 由于测试难度问题，特殊人物任务线只测了部分，如遇到串贴图的问题也欢迎反馈。\n]]>",
+      "minPortRev": "13.2",
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858067819",
+      "assemblyName": "PortraitRetextureEdgeFix",
+      "steamWorkshopId": "3858067819",
+      "previewUrl": "https://images.steamusercontent.com/ugc/16676971886251736782/04BE2D92D43A28FB887DFBA0940C48BE141D4D43/",
+      "downloadMode": "webpage",
+      "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858067819",
+      "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3858067819 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。"
     }
   ]
 }
