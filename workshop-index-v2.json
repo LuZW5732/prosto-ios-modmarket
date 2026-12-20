@@ -2362,6 +2362,27 @@
       "downloadMode": "webpage",
       "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857283689",
       "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3857283689 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。"
+    },
+    {
+      "id": "ChemicalSupplier",
+      "feedbackCount": 0,
+      "downloadCount": 0,
+      "name": "化学供货商",
+      "author": "A",
+      "steamPopularity": 128,
+      "steamDownloads": 10154,
+      "version": "2026.11.11.1",
+      "status": "testing",
+      "summary": "通过电话批量订购非管制及管制化学用品，为制药提供稳定原料。",
+      "description": "通过电话批量订购非管制及管制化学用品，为制药提供稳定原料。",
+      "minPortRev": "13.2",
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833983920",
+      "assemblyName": "ChemicalSupplier",
+      "steamWorkshopId": "3833983920",
+      "previewUrl": "https://images.steamusercontent.com/ugc/18374649020398745490/C1D87BD771B05C3C187C8B976A7F3518E7AF294C/",
+      "downloadMode": "webpage",
+      "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833983920",
+      "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3833983920 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。"
     }
   ]
 }
