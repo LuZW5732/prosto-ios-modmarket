@@ -2341,6 +2341,27 @@
       "downloadMode": "webpage",
       "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858067819",
       "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3858067819 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。"
+    },
+    {
+      "id": "charging_hub",
+      "feedbackCount": 0,
+      "downloadCount": 0,
+      "name": "更好的充电区域-增压充电仓",
+      "author": "大智若小余",
+      "steamPopularity": 38,
+      "steamDownloads": 1391,
+      "version": "1.5.2",
+      "status": "testing",
+      "summary": "你是否也遇到过电池堆了一仓库、充电器却慢悠悠充不过来，只能看着它们空着占地方？",
+      "description": "你是否也遇到过电池堆了一仓库、充电器却慢悠悠充不过来，只能看着它们空着占地方？\r\n这个 Mod 给店里添了一台新机器「增压充电仓」：把电池放进去就能整夜增压充电，充电器从一开始也能一起放进来（未满阵列时按自身速率独立充电）；金属锭扩内仓、电子元件开阵列槽，塞进能量阵列继续加码，阵列放满后充电器也会被增压并让增压穿透到其中电池。每晚可自动弹出充满的电池、吸进没充满的；右键充电器或充电仓都能打开原版风格的设置面板，随时调整快捷键、自动开关与升级成本。悬停充电设备或处于充电设备内、阵列与反应堆旁的电池，还能查看今晚动态充电量。\r\n反馈与建议欢迎留言，如果帮助改善了你的游戏体验，多多支持一下！",
+      "minPortRev": "13.2",
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857283689",
+      "assemblyName": "ChargingHub",
+      "steamWorkshopId": "3857283689",
+      "previewUrl": "https://images.steamusercontent.com/ugc/11645369445392720037/5F703E21BF24752CD7FE3940B5FCD7B8EF8A20D6/",
+      "downloadMode": "webpage",
+      "downloadPageUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857283689",
+      "downloadNotice": "此模组仅通过 Steam 创意工坊提供。请在 PC 端 Steam 订阅，下载完成后将 steamapps\\workshop\\content\\4348910\\3857283689 目录打包为 ZIP，传至手机并在 iOS 启动器的「模组」页导入。"
     }
   ]
 }
