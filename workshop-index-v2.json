@@ -11,12 +11,12 @@
       "steamDownloads": 999999999,
       "nexusPopularity": 999999999,
       "nexusDownloads": 999999999,
-      "name": "【官方免费声明】本IPA免费发布·禁止售卖",
+      "name": "【免费发布声明】本IPA免费发布·禁止售卖",
       "author": "樱大路露娜",
       "version": "免费版",
       "status": "verified",
       "summary": "本移植版由樱大路露娜免费制作发布，严禁任何倒卖或收费打包。闲鱼等渠道花钱购买的玩家请立刻申请全额退款！",
-      "description": "【官方免费发布声明 · 严禁倒卖】\n\n本《深空当铺》iOS 移植版由作者「樱大路露娜」独立制作并面向全体玩家完全免费发布，严禁任何形式的倒卖、二次打包收费或引流售卖！\n\n如果你是在闲鱼、淘宝、拼多多、小红书等平台花钱购买的，或看到被篡改的第三方署名（如冒充“独家优化版”等），请立刻向卖家申请全额退款并举报！\n\n官方免费交流与获取渠道：\n• 官方 QQ 群：835665133\n• B 站官方发布视频：点击下方外链按钮直达【深空当铺iOS移植版】\n\n本条目仅作官方防骗置顶声明，无需下载安装。",
+      "description": "【免费发布声明 · 严禁倒卖】\n\n本《深空当铺》iOS 移植版由「樱大路露娜」独立制作并面向全体玩家完全免费发布，严禁任何形式的倒卖、二次打包收费或引流售卖！\n\n如果你是在闲鱼、淘宝、拼多多、小红书等平台花钱购买的，或看到被篡改的第三方署名（如冒充“独家优化版”等），请立刻向卖家申请全额退款并举报！\n\n免费获取与交流渠道：\n• 交流 QQ 群：835665133\n• B 站发布视频：点击下方外链按钮直达【深空当铺iOS移植版】\n\n本条目仅作免费防骗置顶声明，无需下载安装。",
       "minPortRev": "1.0",
       "sourceUrl": "https://www.bilibili.com/video/BV1Sv27zNErY/?share_source=copy_web&vd_source=7b891b6b2c6651ddfecb60069e1eac3c",
       "downloadPageUrl": "https://www.bilibili.com/video/BV1Sv27zNErY/?share_source=copy_web&vd_source=7b891b6b2c6651ddfecb60069e1eac3c",
@@ -26,7 +26,7 @@
         "https://raw.githubusercontent.com/LuZW5732/prosto-ios-modmarket/main/workshop-free-notice-v2.png"
       ],
       "downloadMode": "webpage",
-      "downloadNotice": "本条目为官方免费防骗置顶声明，点击将跳转至 B 站官方免费发布视频，无需下载模组。"
+      "downloadNotice": "本条目为免费防骗置顶声明，点击将跳转至 B 站发布视频，无需下载模组。"
     },
     {
       "id": "dbfoxtw.exchange-preview",
